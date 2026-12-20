@@ -1,26 +1,109 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-white: #ffffff;
+  --bg-ivory: #faf8f5;
+  --bg-pearl: #f3f1ec;
+  --ink-navy: #0b1f3a;
+  --ink-slate: #3e4c5e;
+  --ink-muted: #64748b;
+  --medical-blue: #1a5a96;
+  --medical-blue-dark: #134474;
+  --clinical-teal: #0e7c7b;
+  --antique-gold: #b6914c;
+  --border-subtle: #e6e2da;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: #0b1f3a;
+  --color-medical: #1a5a96;
+  --color-teal: #0e7c7b;
+  --color-gold: #b6914c;
+  --color-ivory: #faf8f5;
+  --color-pearl: #f3f1ec;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-white);
+  color: var(--ink-navy);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Apple-inspired glass navigation */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+/* Editorial card hover */
+.editorial-card {
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 45px -20px rgba(11, 31, 58, 0.14);
+  border-color: rgba(26, 90, 150, 0.28);
+}
+
+/* Subtle announcement marquee */
+@keyframes announcement-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.announcement-track {
+  display: flex;
+  width: max-content;
+  animation: announcement-scroll 36s linear infinite;
+}
+
+.announcement-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .announcement-track {
+    animation: none;
+  }
+  .editorial-card:hover {
+    transform: none;
+  }
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--medical-blue);
+  outline-offset: 2px;
 }
