@@ -233,7 +233,7 @@ export default function AdminDashboardPage() {
 
   if (loading || !user) {
     return (
-      <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center text-sm text-[#3E4C5E]">
+      <div className="min-h-screen bg-[#FAF7FB] flex items-center justify-center text-sm text-[#334155]">
         Loading Clinic Admin Portal...
       </div>
     );
@@ -253,14 +253,14 @@ export default function AdminDashboardPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] flex flex-col lg:flex-row">
+    <div className="min-h-screen bg-[#FAF7FB] flex flex-col lg:flex-row">
       {/* Sidebar */}
-      <aside className="w-full lg:w-64 bg-[#0B1F3A] text-white flex flex-col justify-between shrink-0">
+      <aside className="w-full lg:w-64 bg-[#0F172A] text-white flex flex-col justify-between shrink-0">
         <div className="p-5 space-y-6">
           <div className="pb-4 border-b border-white/10">
             <DoctorLogo variant="mobile" theme="dark" />
             <p className="text-[11px] text-slate-400 mt-2">
-              {user.name} · <span className="text-[#B6914C] font-medium">{user.role}</span>
+              {user.name} · <span className="text-[#8B5CF6] font-medium">{user.role}</span>
             </p>
           </div>
 
@@ -277,7 +277,7 @@ export default function AdminDashboardPage() {
                     onClick={() => setTab(item.key)}
                     className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-medium text-left transition-colors ${
                       active
-                        ? "bg-[#1A5A96] text-white"
+                        ? "bg-[#9B528F] text-white"
                         : "text-slate-300 hover:bg-white/10 hover:text-white"
                     }`}
                   >
@@ -306,7 +306,7 @@ export default function AdminDashboardPage() {
       {/* Main Content */}
       <main className="flex-1 p-5 sm:p-8 lg:p-10 max-w-6xl w-full space-y-6">
         {toast && (
-          <div className="fixed bottom-5 right-5 z-50 px-5 py-3 rounded-full bg-[#0B1F3A] text-white text-xs font-medium shadow-lg">
+          <div className="fixed bottom-5 right-5 z-50 px-5 py-3 rounded-full bg-[#0F172A] text-white text-xs font-medium shadow-lg">
             {toast}
           </div>
         )}
@@ -315,10 +315,10 @@ export default function AdminDashboardPage() {
         {tab === "dashboard" && (
           <div className="space-y-8">
             <div>
-              <h1 className="font-display text-3xl font-semibold text-[#0B1F3A]">
+              <h1 className="font-display text-3xl font-semibold text-[#0F172A]">
                 Clinic Operations Dashboard
               </h1>
-              <p className="text-sm text-[#3E4C5E] mt-1">
+              <p className="text-sm text-[#334155] mt-1">
                 Overview of patient enquiries, clinical content, and published articles.
               </p>
             </div>
@@ -330,23 +330,23 @@ export default function AdminDashboardPage() {
                 ["Scheduled Visits", stats.scheduled ?? 0, "Appointments"],
                 ["Published Articles", stats.publishedBlogs ?? 0, "Patient Blog"],
               ].map(([label, value, sub]) => (
-                <div key={String(label)} className="p-5 rounded-2xl bg-white border border-[#E6E2DA]">
+                <div key={String(label)} className="p-5 rounded-2xl bg-white border border-[#E2E8F0]">
                   <p className="text-xs text-[#64748B]">{label}</p>
-                  <p className="font-display text-3xl font-semibold text-[#0B1F3A] mt-1">{value}</p>
-                  <p className="text-[11px] text-[#0E7C7B] mt-1">{sub}</p>
+                  <p className="font-display text-3xl font-semibold text-[#0F172A] mt-1">{value}</p>
+                  <p className="text-[11px] text-[#0EA5E9] mt-1">{sub}</p>
                 </div>
               ))}
             </div>
 
-            <div className="rounded-2xl bg-white border border-[#E6E2DA] p-6 space-y-4">
+            <div className="rounded-2xl bg-white border border-[#E2E8F0] p-6 space-y-4">
               <div className="flex items-center justify-between">
-                <h2 className="font-display text-lg font-semibold text-[#0B1F3A]">
+                <h2 className="font-display text-lg font-semibold text-[#0F172A]">
                   Recent Appointment Requests
                 </h2>
                 <button
                   type="button"
                   onClick={() => setTab("crm")}
-                  className="text-xs font-medium text-[#1A5A96] hover:underline"
+                  className="text-xs font-medium text-[#9B528F] hover:underline"
                 >
                   Open Full CRM →
                 </button>
@@ -356,16 +356,16 @@ export default function AdminDashboardPage() {
                   No appointment requests yet. Submissions from the website appear here instantly.
                 </p>
               ) : (
-                <div className="divide-y divide-[#E6E2DA]">
+                <div className="divide-y divide-[#E2E8F0]">
                   {enquiries.slice(0, 5).map((e) => (
                     <div key={e.id} className="py-3 flex flex-wrap items-center justify-between gap-3 text-sm">
                       <div>
-                        <p className="font-medium text-[#0B1F3A]">{e.patient_name}</p>
+                        <p className="font-medium text-[#0F172A]">{e.patient_name}</p>
                         <p className="text-xs text-[#64748B]">
                           {e.phone} · {e.category} {e.preferred_date ? `· Preferred: ${e.preferred_date}` : ""}
                         </p>
                       </div>
-                      <span className="text-xs px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] font-medium text-[#0B1F3A]">
+                      <span className="text-xs px-3 py-1 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] font-medium text-[#0F172A]">
                         {e.status}
                       </span>
                     </div>
@@ -381,7 +381,7 @@ export default function AdminDashboardPage() {
           <div className="space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+                <h1 className="font-display text-2xl font-semibold text-[#0F172A]">
                   Appointments &amp; Enquiry CRM
                 </h1>
                 <p className="text-xs text-[#64748B]">
@@ -392,7 +392,7 @@ export default function AdminDashboardPage() {
                 <select
                   value={statusFilter}
                   onChange={(e) => setStatusFilter(e.target.value)}
-                  className="rounded-xl border border-[#E6E2DA] bg-white px-3 py-2 text-xs text-[#0B1F3A]"
+                  className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A]"
                 >
                   <option value="ALL">All Statuses</option>
                   <option value="New">New</option>
@@ -403,7 +403,7 @@ export default function AdminDashboardPage() {
                 </select>
                 <a
                   href="/api/enquiries?format=csv"
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0B1F3A] text-white text-xs font-medium hover:bg-[#1A5A96]"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#9B528F] text-white text-xs font-medium hover:bg-[#7A3E72]"
                 >
                   <Download className="w-3.5 h-3.5" /> Export CSV
                 </a>
@@ -411,29 +411,29 @@ export default function AdminDashboardPage() {
             </div>
 
             {enquiries.length === 0 ? (
-              <div className="p-8 rounded-2xl bg-white border border-[#E6E2DA] text-sm text-[#64748B] text-center">
+              <div className="p-8 rounded-2xl bg-white border border-[#E2E8F0] text-sm text-[#64748B] text-center">
                 No enquiries match the selected filter.
               </div>
             ) : (
               <div className="space-y-4">
                 {enquiries.map((e) => (
-                  <div key={e.id} className="p-5 rounded-2xl bg-white border border-[#E6E2DA] space-y-4">
+                  <div key={e.id} className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
                     <div className="flex flex-wrap items-start justify-between gap-4">
                       <div>
-                        <h3 className="font-display text-base font-semibold text-[#0B1F3A]">
+                        <h3 className="font-display text-base font-semibold text-[#0F172A]">
                           #{e.id} · {e.patient_name}
                         </h3>
-                        <p className="text-xs text-[#3E4C5E] mt-0.5">
+                        <p className="text-xs text-[#334155] mt-0.5">
                           Phone: <strong>{e.phone}</strong> {e.email ? `· ${e.email}` : ""} ·{" "}
                           {e.category} {e.treatment_interest ? `(${e.treatment_interest})` : ""}
                         </p>
                         {e.preferred_date && (
-                          <p className="text-xs text-[#0E7C7B] mt-0.5">
+                          <p className="text-xs text-[#0EA5E9] mt-0.5">
                             Preferred Date: {e.preferred_date}
                           </p>
                         )}
                         {e.message && (
-                          <p className="text-xs text-[#64748B] mt-2 bg-[#FAF8F5] p-2.5 rounded-lg">
+                          <p className="text-xs text-[#64748B] mt-2 bg-[#FAF7FB] p-2.5 rounded-lg">
                             {e.message}
                           </p>
                         )}
@@ -443,7 +443,7 @@ export default function AdminDashboardPage() {
                         <select
                           defaultValue={e.status}
                           onChange={(ev) => updateEnquiry(e.id, { status: ev.target.value })}
-                          className="rounded-xl border border-[#E6E2DA] px-3 py-1.5 text-xs font-medium text-[#0B1F3A]"
+                          className="rounded-xl border border-[#E2E8F0] px-3 py-1.5 text-xs font-medium text-[#0F172A]"
                         >
                           {["New", "Contacted", "Appointment Scheduled", "Completed", "Closed"].map(
                             (st) => (
@@ -458,13 +458,13 @@ export default function AdminDashboardPage() {
                           defaultValue={e.follow_up_date}
                           title="Follow-up Reminder Date"
                           onBlur={(ev) => updateEnquiry(e.id, { follow_up_date: ev.target.value })}
-                          className="rounded-xl border border-[#E6E2DA] px-2.5 py-1.5 text-xs"
+                          className="rounded-xl border border-[#E2E8F0] px-2.5 py-1.5 text-xs"
                         />
                       </div>
                     </div>
 
                     {/* Notes */}
-                    <div className="pt-3 border-t border-[#E6E2DA] space-y-2">
+                    <div className="pt-3 border-t border-[#E2E8F0] space-y-2">
                       <div className="flex gap-2">
                         <input
                           type="text"
@@ -473,20 +473,20 @@ export default function AdminDashboardPage() {
                             setNoteDrafts((prev) => ({ ...prev, [e.id]: ev.target.value }))
                           }
                           placeholder="Add staff follow-up note..."
-                          className="flex-1 rounded-xl border border-[#E6E2DA] px-3 py-1.5 text-xs"
+                          className="flex-1 rounded-xl border border-[#E2E8F0] px-3 py-1.5 text-xs"
                         />
                         <button
                           type="button"
                           onClick={() => updateEnquiry(e.id, { note: noteDrafts[e.id] || "" })}
-                          className="px-3.5 py-1.5 rounded-xl bg-[#0B1F3A] text-white text-xs font-medium"
+                          className="px-3.5 py-1.5 rounded-xl bg-[#0F172A] text-white text-xs font-medium"
                         >
                           Add Note
                         </button>
                       </div>
                       {e.notes && e.notes.length > 0 && (
-                        <ul className="space-y-1 text-xs text-[#3E4C5E]">
+                        <ul className="space-y-1 text-xs text-[#334155]">
                           {e.notes.map((n) => (
-                            <li key={n.id} className="bg-[#FAF8F5] px-3 py-1.5 rounded-lg">
+                            <li key={n.id} className="bg-[#FAF7FB] px-3 py-1.5 rounded-lg">
                               <strong>{n.author_name}:</strong> {n.note}
                             </li>
                           ))}
@@ -503,31 +503,31 @@ export default function AdminDashboardPage() {
         {/* CMS (FAQs, Testimonials, Treatments overview) */}
         {tab === "cms" && (
           <div className="space-y-8">
-            <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+            <h1 className="font-display text-2xl font-semibold text-[#0F172A]">
               CMS — Clinical Content, FAQs &amp; Consented Testimonials
             </h1>
 
             {/* Add FAQ */}
-            <div className="p-6 rounded-2xl bg-white border border-[#E6E2DA] space-y-4">
-              <h2 className="font-display text-lg font-semibold text-[#0B1F3A]">Manage FAQs ({faqs.length})</h2>
+            <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
+              <h2 className="font-display text-lg font-semibold text-[#0F172A]">Manage FAQs ({faqs.length})</h2>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <input
                   placeholder="Category (e.g., General)"
                   value={newFaq.category}
                   onChange={(e) => setNewFaq({ ...newFaq, category: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <input
                   placeholder="Question"
                   value={newFaq.question}
                   onChange={(e) => setNewFaq({ ...newFaq, question: e.target.value })}
-                  className="sm:col-span-2 rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="sm:col-span-2 rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <textarea
                   placeholder="Doctor-verified answer"
                   value={newFaq.answer}
                   onChange={(e) => setNewFaq({ ...newFaq, answer: e.target.value })}
-                  className="sm:col-span-3 rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="sm:col-span-3 rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                   rows={2}
                 />
               </div>
@@ -544,16 +544,16 @@ export default function AdminDashboardPage() {
                   showToast("FAQ added");
                   loadTabData("cms");
                 }}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0B1F3A] text-white text-xs font-medium"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0F172A] text-white text-xs font-medium"
               >
                 <Plus className="w-3.5 h-3.5" /> Add FAQ
               </button>
 
-              <div className="divide-y divide-[#E6E2DA] pt-2">
+              <div className="divide-y divide-[#E2E8F0] pt-2">
                 {faqs.map((f) => (
                   <div key={Number(f.id)} className="py-2.5 flex items-center justify-between gap-4 text-xs">
                     <div>
-                      <p className="font-semibold text-[#0B1F3A]">{String(f.question)}</p>
+                      <p className="font-semibold text-[#0F172A]">{String(f.question)}</p>
                       <p className="text-[#64748B] line-clamp-1">{String(f.answer)}</p>
                     </div>
                     <button
@@ -577,8 +577,8 @@ export default function AdminDashboardPage() {
             </div>
 
             {/* Consented Testimonials */}
-            <div className="p-6 rounded-2xl bg-white border border-[#E6E2DA] space-y-4">
-              <h2 className="font-display text-lg font-semibold text-[#0B1F3A]">
+            <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
+              <h2 className="font-display text-lg font-semibold text-[#0F172A]">
                 Consented Patient Testimonials ({testimonials.length})
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -586,23 +586,23 @@ export default function AdminDashboardPage() {
                   placeholder="Patient Name / Initials"
                   value={newTestimonial.patient_label}
                   onChange={(e) => setNewTestimonial({ ...newTestimonial, patient_label: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <input
                   placeholder="Treatment Context (e.g., IMRT Breast Care)"
                   value={newTestimonial.treatment_context}
                   onChange={(e) => setNewTestimonial({ ...newTestimonial, treatment_context: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <textarea
                   placeholder="Patient quote (written consent must be on file)"
                   value={newTestimonial.quote}
                   onChange={(e) => setNewTestimonial({ ...newTestimonial, quote: e.target.value })}
-                  className="sm:col-span-2 rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="sm:col-span-2 rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                   rows={2}
                 />
               </div>
-              <label className="flex items-center gap-2 text-xs text-[#3E4C5E]">
+              <label className="flex items-center gap-2 text-xs text-[#334155]">
                 <input
                   type="checkbox"
                   checked={newTestimonial.consent_verified}
@@ -635,7 +635,7 @@ export default function AdminDashboardPage() {
                   showToast("Consented testimonial saved");
                   loadTabData("cms");
                 }}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0B1F3A] text-white text-xs font-medium"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0F172A] text-white text-xs font-medium"
               >
                 <Plus className="w-3.5 h-3.5" /> Add Testimonial
               </button>
@@ -646,33 +646,33 @@ export default function AdminDashboardPage() {
         {/* BLOG MANAGER */}
         {tab === "blog" && (
           <div className="space-y-6">
-            <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">Blog Manager</h1>
-            <form onSubmit={createBlog} className="p-6 rounded-2xl bg-white border border-[#E6E2DA] space-y-4">
-              <h2 className="font-display text-base font-semibold text-[#0B1F3A]">Publish New Article</h2>
+            <h1 className="font-display text-2xl font-semibold text-[#0F172A]">Blog Manager</h1>
+            <form onSubmit={createBlog} className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
+              <h2 className="font-display text-base font-semibold text-[#0F172A]">Publish New Article</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <input
                   required
                   placeholder="Article Title"
                   value={newBlog.title}
                   onChange={(e) => setNewBlog({ ...newBlog, title: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3.5 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-xs"
                 />
                 <input
                   placeholder="Category"
                   value={newBlog.category}
                   onChange={(e) => setNewBlog({ ...newBlog, category: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3.5 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-xs"
                 />
                 <input
                   placeholder="Comma-separated Tags"
                   value={newBlog.tags}
                   onChange={(e) => setNewBlog({ ...newBlog, tags: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3.5 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-xs"
                 />
                 <select
                   value={newBlog.status}
                   onChange={(e) => setNewBlog({ ...newBlog, status: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3.5 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-xs"
                 >
                   <option value="PUBLISHED">Publish Immediately</option>
                   <option value="DRAFT">Save as Draft</option>
@@ -683,7 +683,7 @@ export default function AdminDashboardPage() {
                   placeholder="Short Excerpt"
                   value={newBlog.excerpt}
                   onChange={(e) => setNewBlog({ ...newBlog, excerpt: e.target.value })}
-                  className="sm:col-span-2 rounded-xl border border-[#E6E2DA] px-3.5 py-2 text-xs"
+                  className="sm:col-span-2 rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-xs"
                 />
                 <textarea
                   required
@@ -691,22 +691,22 @@ export default function AdminDashboardPage() {
                   placeholder="Article body (supports ## headings and - bullet lists)"
                   value={newBlog.content}
                   onChange={(e) => setNewBlog({ ...newBlog, content: e.target.value })}
-                  className="sm:col-span-2 rounded-xl border border-[#E6E2DA] px-3.5 py-2 text-xs"
+                  className="sm:col-span-2 rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-xs"
                 />
               </div>
               <button
                 type="submit"
-                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0B1F3A] text-white text-xs font-medium"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0F172A] text-white text-xs font-medium"
               >
                 <Plus className="w-3.5 h-3.5" /> Save Article
               </button>
             </form>
 
-            <div className="rounded-2xl bg-white border border-[#E6E2DA] divide-y divide-[#E6E2DA]">
+            <div className="rounded-2xl bg-white border border-[#E2E8F0] divide-y divide-[#E2E8F0]">
               {blogs.map((b) => (
                 <div key={Number(b.id)} className="p-4 flex items-center justify-between gap-4 text-xs">
                   <div>
-                    <p className="font-semibold text-[#0B1F3A]">{String(b.title)}</p>
+                    <p className="font-semibold text-[#0F172A]">{String(b.title)}</p>
                     <p className="text-[#64748B]">
                       {String(b.category)} · Status: <strong>{String(b.status)}</strong> · /blog/{String(b.slug)}
                     </p>
@@ -736,18 +736,18 @@ export default function AdminDashboardPage() {
         {tab === "media" && (
           <div className="space-y-6">
             <div className="flex items-center justify-between">
-              <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">Media Library</h1>
-              <label className="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0B1F3A] text-white text-xs font-medium">
+              <h1 className="font-display text-2xl font-semibold text-[#0F172A]">Media Library</h1>
+              <label className="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0F172A] text-white text-xs font-medium">
                 <Plus className="w-3.5 h-3.5" /> Upload Image
                 <input type="file" accept="image/*" onChange={handleMediaUpload} className="hidden" />
               </label>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {media.map((m) => (
-                <div key={Number(m.id)} className="rounded-2xl bg-white border border-[#E6E2DA] overflow-hidden">
+                <div key={Number(m.id)} className="rounded-2xl bg-white border border-[#E2E8F0] overflow-hidden">
                   <img src={String(m.url)} alt={String(m.alt_text)} className="w-full h-36 object-cover" />
                   <div className="p-3 text-xs space-y-1">
-                    <p className="font-semibold text-[#0B1F3A] truncate">{String(m.filename)}</p>
+                    <p className="font-semibold text-[#0F172A] truncate">{String(m.filename)}</p>
                     <p className="text-[#64748B] truncate">{String(m.url)}</p>
                   </div>
                 </div>
@@ -759,15 +759,15 @@ export default function AdminDashboardPage() {
         {/* SEO MANAGER */}
         {tab === "seo" && (
           <div className="space-y-6">
-            <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">SEO Metadata Manager</h1>
-            <div className="rounded-2xl bg-white border border-[#E6E2DA] p-6 space-y-4">
-              <h2 className="font-display text-base font-semibold text-[#0B1F3A]">
+            <h1 className="font-display text-2xl font-semibold text-[#0F172A]">SEO Metadata Manager</h1>
+            <div className="rounded-2xl bg-white border border-[#E2E8F0] p-6 space-y-4">
+              <h2 className="font-display text-base font-semibold text-[#0F172A]">
                 Treatment Pages SEO ({treatments.length})
               </h2>
               <div className="space-y-3">
                 {treatments.map((t) => (
-                  <div key={Number(t.id)} className="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E6E2DA] grid grid-cols-1 md:grid-cols-3 gap-2 text-xs items-center">
-                    <span className="font-semibold text-[#0B1F3A]">/treatments/{String(t.slug)}</span>
+                  <div key={Number(t.id)} className="p-3.5 rounded-xl bg-[#FAF7FB] border border-[#E2E8F0] grid grid-cols-1 md:grid-cols-3 gap-2 text-xs items-center">
+                    <span className="font-semibold text-[#0F172A]">/treatments/{String(t.slug)}</span>
                     <input
                       defaultValue={String(t.seo_title)}
                       onBlur={async (e) => {
@@ -782,7 +782,7 @@ export default function AdminDashboardPage() {
                         });
                         showToast("SEO title saved");
                       }}
-                      className="rounded-lg border border-[#E6E2DA] bg-white px-2.5 py-1.5"
+                      className="rounded-lg border border-[#E2E8F0] bg-white px-2.5 py-1.5"
                     />
                     <input
                       defaultValue={String(t.seo_description)}
@@ -798,7 +798,7 @@ export default function AdminDashboardPage() {
                         });
                         showToast("Meta description saved");
                       }}
-                      className="rounded-lg border border-[#E6E2DA] bg-white px-2.5 py-1.5"
+                      className="rounded-lg border border-[#E2E8F0] bg-white px-2.5 py-1.5"
                     />
                   </div>
                 ))}
@@ -813,32 +813,32 @@ export default function AdminDashboardPage() {
         {/* STAFF ACCOUNTS */}
         {tab === "staff" && user.role === "ADMIN" && (
           <div className="space-y-6">
-            <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">Staff Accounts &amp; Roles</h1>
-            <div className="p-6 rounded-2xl bg-white border border-[#E6E2DA] space-y-4">
+            <h1 className="font-display text-2xl font-semibold text-[#0F172A]">Staff Accounts &amp; Roles</h1>
+            <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
                 <input
                   placeholder="Full Name"
                   value={newStaff.name}
                   onChange={(e) => setNewStaff({ ...newStaff, name: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <input
                   placeholder="Email"
                   value={newStaff.email}
                   onChange={(e) => setNewStaff({ ...newStaff, email: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <input
                   type="password"
                   placeholder="Initial Password"
                   value={newStaff.password}
                   onChange={(e) => setNewStaff({ ...newStaff, password: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 />
                 <select
                   value={newStaff.role}
                   onChange={(e) => setNewStaff({ ...newStaff, role: e.target.value })}
-                  className="rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs"
+                  className="rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs"
                 >
                   <option value="STAFF">STAFF (CRM Only)</option>
                   <option value="EDITOR">EDITOR (CMS + CRM)</option>
@@ -858,19 +858,19 @@ export default function AdminDashboardPage() {
                   showToast("Staff account created");
                   loadTabData("staff");
                 }}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0B1F3A] text-white text-xs font-medium"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0F172A] text-white text-xs font-medium"
               >
                 <Plus className="w-3.5 h-3.5" /> Add Staff Account
               </button>
 
-              <div className="divide-y divide-[#E6E2DA]">
+              <div className="divide-y divide-[#E2E8F0]">
                 {staff.map((s) => (
                   <div key={Number(s.id)} className="py-2.5 flex items-center justify-between text-xs">
                     <div>
-                      <p className="font-semibold text-[#0B1F3A]">{String(s.name)}</p>
+                      <p className="font-semibold text-[#0F172A]">{String(s.name)}</p>
                       <p className="text-[#64748B]">{String(s.email)}</p>
                     </div>
-                    <span className="px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] font-medium">
+                    <span className="px-3 py-1 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] font-medium">
                       {String(s.role)}
                     </span>
                   </div>
@@ -883,25 +883,25 @@ export default function AdminDashboardPage() {
         {/* ANALYTICS */}
         {tab === "analytics" && (
           <div className="space-y-6">
-            <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+            <h1 className="font-display text-2xl font-semibold text-[#0F172A]">
               Analytics &amp; Google Integrations
             </h1>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <div className="p-5 rounded-2xl bg-white border border-[#E6E2DA]">
+              <div className="p-5 rounded-2xl bg-white border border-[#E2E8F0]">
                 <p className="text-xs text-[#64748B]">Google Analytics 4 (GA4)</p>
-                <p className="font-semibold text-[#0B1F3A] mt-1">
+                <p className="font-semibold text-[#0F172A] mt-1">
                   {settings.ga4_id || "Not configured (set in Settings)"}
                 </p>
               </div>
-              <div className="p-5 rounded-2xl bg-white border border-[#E6E2DA]">
+              <div className="p-5 rounded-2xl bg-white border border-[#E2E8F0]">
                 <p className="text-xs text-[#64748B]">Google Tag Manager (GTM)</p>
-                <p className="font-semibold text-[#0B1F3A] mt-1">
+                <p className="font-semibold text-[#0F172A] mt-1">
                   {settings.gtm_id || "Not configured (set in Settings)"}
                 </p>
               </div>
-              <div className="p-5 rounded-2xl bg-white border border-[#E6E2DA]">
+              <div className="p-5 rounded-2xl bg-white border border-[#E2E8F0]">
                 <p className="text-xs text-[#64748B]">Appointment Conversion Leads</p>
-                <p className="font-display text-2xl font-semibold text-[#0E7C7B] mt-1">
+                <p className="font-display text-2xl font-semibold text-[#0EA5E9] mt-1">
                   {stats.totalEnquiries ?? 0}
                 </p>
               </div>
@@ -913,17 +913,17 @@ export default function AdminDashboardPage() {
         {tab === "settings" && (
           <form onSubmit={saveSettings} className="space-y-6">
             <div className="flex items-center justify-between">
-              <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+              <h1 className="font-display text-2xl font-semibold text-[#0F172A]">
                 Website &amp; Doctor Profile Settings
               </h1>
               <button
                 type="submit"
-                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0B1F3A] text-white text-xs font-medium"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0F172A] text-white text-xs font-medium"
               >
                 <Save className="w-3.5 h-3.5" /> Save Settings
               </button>
             </div>
-            <div className="p-6 rounded-2xl bg-white border border-[#E6E2DA] grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+            <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
               {[
                 ["doctor_name", "Doctor Name"],
                 ["qualifications", "Qualifications"],
@@ -947,11 +947,11 @@ export default function AdminDashboardPage() {
                 ["gtm_id", "Google Tag Manager ID (GTM-XXXX)"],
               ].map(([key, label]) => (
                 <div key={key}>
-                  <label className="block font-medium text-[#0B1F3A] mb-1">{label}</label>
+                  <label className="block font-medium text-[#0F172A] mb-1">{label}</label>
                   <input
                     value={settings[key] || ""}
                     onChange={(e) => setSettings({ ...settings, [key]: e.target.value })}
-                    className="w-full rounded-xl border border-[#E6E2DA] px-3 py-2 text-xs text-[#0B1F3A]"
+                    className="w-full rounded-xl border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A]"
                   />
                 </div>
               ))}
@@ -962,15 +962,15 @@ export default function AdminDashboardPage() {
         {/* AUDIT LOGS */}
         {tab === "audit" && (
           <div className="space-y-4">
-            <h1 className="font-display text-2xl font-semibold text-[#0B1F3A]">Security &amp; Audit Logs</h1>
-            <div className="rounded-2xl bg-white border border-[#E6E2DA] divide-y divide-[#E6E2DA]">
+            <h1 className="font-display text-2xl font-semibold text-[#0F172A]">Security &amp; Audit Logs</h1>
+            <div className="rounded-2xl bg-white border border-[#E2E8F0] divide-y divide-[#E2E8F0]">
               {auditLogs.map((log) => (
                 <div key={Number(log.id)} className="p-3.5 flex flex-wrap items-center justify-between gap-2 text-xs">
                   <div>
-                    <span className="font-semibold text-[#0B1F3A]">{String(log.action)}</span>{" "}
+                    <span className="font-semibold text-[#0F172A]">{String(log.action)}</span>{" "}
                     <span className="text-[#64748B]">by {String(log.user_email)}</span>
                     {Boolean(log.details) && (
-                      <span className="text-[#3E4C5E]"> — {String(log.details)}</span>
+                      <span className="text-[#334155]"> — {String(log.details)}</span>
                     )}
                   </div>
                   <span className="text-[#64748B]">{String(log.created_at)}</span>

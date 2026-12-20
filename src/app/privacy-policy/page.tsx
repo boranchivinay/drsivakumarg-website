@@ -9,9 +9,9 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 space-y-6">
-      <h1 className="font-display text-4xl font-semibold text-[#0B1F3A]">Privacy Policy</h1>
+      <h1 className="font-display text-4xl font-semibold text-[#0F172A]">Privacy Policy</h1>
       <p className="text-sm text-[#64748B]">Last updated: December 2026</p>
-      <div className="space-y-4 text-sm sm:text-base text-[#3E4C5E] leading-relaxed">
+      <div className="space-y-4 text-sm sm:text-base text-[#334155] leading-relaxed">
         <p>
           We respect patient and visitor privacy. This website collects only the minimal contact
           information voluntarily submitted through appointment enquiry forms (such as name, phone

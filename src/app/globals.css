@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
 :root {
+  --primary: #9b528f;
+  --primary-light: #b06aa5;
+  --primary-dark: #7a3e72;
+  --accent-violet: #8b5cf6;
+  --accent-sky: #0ea5e9;
+  --brand-gradient: linear-gradient(135deg, #9b528f 0%, #8b5cf6 100%);
+  --brand-gradient-soft: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 50%, #fdf2f8 100%);
   --bg-white: #ffffff;
-  --bg-ivory: #faf8f5;
-  --bg-pearl: #f3f1ec;
-  --ink-navy: #0b1f3a;
-  --ink-slate: #3e4c5e;
+  --bg-soft: #faf7fb;
+  --ink-dark: #0f172a;
+  --ink-slate: #334155;
   --ink-muted: #64748b;
-  --medical-blue: #1a5a96;
-  --medical-blue-dark: #134474;
-  --clinical-teal: #0e7c7b;
-  --antique-gold: #b6914c;
-  --border-subtle: #e6e2da;
+  --border-subtle: #e2e8f0;
 }
 
 @theme inline {
-  --color-navy: #0b1f3a;
-  --color-medical: #1a5a96;
-  --color-teal: #0e7c7b;
-  --color-gold: #b6914c;
-  --color-ivory: #faf8f5;
-  --color-pearl: #f3f1ec;
+  --color-primary: #9b528f;
+  --color-primary-light: #b06aa5;
+  --color-primary-dark: #7a3e72;
+  --color-violet-brand: #8b5cf6;
+  --color-sky-brand: #0ea5e9;
+  --color-dark: #0f172a;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-cormorant), Georgia, serif;
@@ -34,7 +36,7 @@ html {
 
 body {
   background-color: var(--bg-white);
-  color: var(--ink-navy);
+  color: var(--ink-dark);
   font-family: var(--font-sans);
   overflow-x: hidden;
 }
@@ -48,14 +50,20 @@ h1, h2, h3, h4, .font-display {
   font-family: var(--font-serif);
 }
 
-/* Apple-inspired glass navigation */
 .glass-nav {
-  background: rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.88);
   backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
 }
 
-/* Editorial card hover */
+.brand-gradient-bg {
+  background: linear-gradient(135deg, #9b528f 0%, #8b5cf6 100%);
+}
+
+.brand-soft-bg {
+  background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 50%, #fdf2f8 100%);
+}
+
 .editorial-card {
   background: #ffffff;
   border: 1px solid var(--border-subtle);
@@ -66,11 +74,10 @@ h1, h2, h3, h4, .font-display {
 
 .editorial-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 20px 45px -20px rgba(11, 31, 58, 0.14);
-  border-color: rgba(26, 90, 150, 0.28);
+  box-shadow: 0 20px 45px -18px rgba(155, 82, 143, 0.22);
+  border-color: rgba(155, 82, 143, 0.35);
 }
 
-/* Subtle announcement marquee */
 @keyframes announcement-scroll {
   0% {
     transform: translateX(0%);
@@ -102,8 +109,7 @@ h1, h2, h3, h4, .font-display {
   }
 }
 
-/* Accessible focus outlines */
 :focus-visible {
-  outline: 2px solid var(--medical-blue);
+  outline: 2px solid var(--primary);
   outline-offset: 2px;
 }

@@ -66,17 +66,17 @@ export default async function BlogDetailPage({
         }}
       />
 
-      <header className="bg-[#FAF8F5] border-b border-[#E6E2DA] py-14 lg:py-20">
+      <header className="bg-[#FAF7FB] border-b border-[#E2E8F0] py-14 lg:py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1A5A96] hover:text-[#0B1F3A]"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#9B528F] hover:text-[#0F172A]"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to All Articles</span>
           </Link>
           <div className="flex flex-wrap items-center gap-3 text-xs">
-            <span className="font-semibold uppercase tracking-wider text-[#0E7C7B]">
+            <span className="font-semibold uppercase tracking-wider text-[#0EA5E9]">
               {post.category}
             </span>
             {post.published_at && (
@@ -90,15 +90,15 @@ export default async function BlogDetailPage({
               </span>
             )}
           </div>
-          <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#0B1F3A] leading-tight">
+          <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#0F172A] leading-tight">
             {post.title}
           </h1>
-          <p className="text-base sm:text-lg text-[#3E4C5E] leading-relaxed">{post.excerpt}</p>
+          <p className="text-base sm:text-lg text-[#334155] leading-relaxed">{post.excerpt}</p>
         </div>
       </header>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 space-y-10">
-        <div className="rounded-3xl overflow-hidden border border-[#E6E2DA]">
+        <div className="rounded-3xl overflow-hidden border border-[#E2E8F0]">
           <img
             src={post.featured_image}
             alt={post.title}
@@ -106,18 +106,18 @@ export default async function BlogDetailPage({
           />
         </div>
 
-        <div className="space-y-5 text-[#3E4C5E] leading-relaxed text-base">
+        <div className="space-y-5 text-[#334155] leading-relaxed text-base">
           {blocks.map((block, idx) => {
             if (block.startsWith("## ")) {
               return (
-                <h2 key={idx} className="font-display text-2xl sm:text-3xl font-semibold text-[#0B1F3A] pt-4">
+                <h2 key={idx} className="font-display text-2xl sm:text-3xl font-semibold text-[#0F172A] pt-4">
                   {block.replace(/^##\s+/, "")}
                 </h2>
               );
             }
             if (block.startsWith("### ")) {
               return (
-                <h3 key={idx} className="font-display text-xl font-semibold text-[#0B1F3A] pt-2">
+                <h3 key={idx} className="font-display text-xl font-semibold text-[#0F172A] pt-2">
                   {block.replace(/^###\s+/, "")}
                 </h3>
               );
@@ -137,12 +137,12 @@ export default async function BlogDetailPage({
         </div>
 
         {/* Tags & Social Share */}
-        <div className="pt-8 border-t border-[#E6E2DA] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="pt-8 border-t border-[#E2E8F0] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex flex-wrap gap-2">
             {post.tags.map((tag) => (
               <span
                 key={tag}
-                className="text-xs px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] text-[#3E4C5E]"
+                className="text-xs px-3 py-1 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] text-[#334155]"
               >
                 #{tag}
               </span>
@@ -157,7 +157,7 @@ export default async function BlogDetailPage({
               href={`https://wa.me/?text=${encodedTitle}%20${encodedUrl}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 py-1.5 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] hover:border-[#0E7C7B] text-[#0B1F3A]"
+              className="px-3 py-1.5 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] hover:border-[#0EA5E9] text-[#0F172A]"
             >
               WhatsApp
             </a>
@@ -165,7 +165,7 @@ export default async function BlogDetailPage({
               href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 py-1.5 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] hover:border-[#1A5A96] text-[#0B1F3A]"
+              className="px-3 py-1.5 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] hover:border-[#9B528F] text-[#0F172A]"
             >
               LinkedIn
             </a>
@@ -173,7 +173,7 @@ export default async function BlogDetailPage({
               href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 py-1.5 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] hover:border-[#1A5A96] text-[#0B1F3A]"
+              className="px-3 py-1.5 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] hover:border-[#9B528F] text-[#0F172A]"
             >
               Facebook
             </a>
@@ -181,18 +181,18 @@ export default async function BlogDetailPage({
         </div>
 
         {/* CTA */}
-        <div className="p-8 rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="p-8 rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <h3 className="font-display text-xl font-semibold text-[#0B1F3A]">
+            <h3 className="font-display text-xl font-semibold text-[#0F172A]">
               Have questions about your treatment plan?
             </h3>
-            <p className="text-sm text-[#3E4C5E] mt-1">
+            <p className="text-sm text-[#334155] mt-1">
               Schedule a personalized consultation with Dr. Siva Kumar G at Omega Hospitals, Hyderabad.
             </p>
           </div>
           <Link
             href="/book-appointment"
-            className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#0B1F3A] text-white text-sm font-medium hover:bg-[#1A5A96] shrink-0"
+            className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#9B528F] text-white text-sm font-medium hover:bg-[#7A3E72] shrink-0"
           >
             Book Appointment
           </Link>

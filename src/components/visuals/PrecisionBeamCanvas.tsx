@@ -36,8 +36,8 @@ export function PrecisionBeamCanvas({ className = "" }: { className?: string }) 
     camera.position.set(0, 0.4, 5.4);
 
     // Ambient + subtle directional lights
-    scene.add(new THREE.AmbientLight(0xffffff, 1.1));
-    const keyLight = new THREE.DirectionalLight(0x1a5a96, 1.4);
+    scene.add(new THREE.AmbientLight(0xffffff, 1.15));
+    const keyLight = new THREE.DirectionalLight(0x9b528f, 1.4);
     keyLight.position.set(4, 5, 6);
     scene.add(keyLight);
 
@@ -47,16 +47,16 @@ export function PrecisionBeamCanvas({ className = "" }: { className?: string }) 
     // Protective iso-dose wireframe shell
     const shellGeo = new THREE.IcosahedronGeometry(1.55, 2);
     const shellMat = new THREE.MeshBasicMaterial({
-      color: 0x1a5a96,
+      color: 0x9b528f,
       wireframe: true,
       transparent: true,
-      opacity: 0.18,
+      opacity: 0.2,
     });
     const shell = new THREE.Mesh(shellGeo, shellMat);
     root.add(shell);
 
     // Three rotational gantry / arc rings (VMAT / CyberKnife concept)
-    const ringColors = [0x0b1f3a, 0x0e7c7b, 0xb6914c];
+    const ringColors = [0x9b528f, 0x8b5cf6, 0x0ea5e9];
     const rings: THREE.Mesh[] = [];
     ringColors.forEach((hex, idx) => {
       const torusGeo = new THREE.TorusGeometry(1.95 + idx * 0.22, 0.016, 16, 96);
@@ -65,7 +65,7 @@ export function PrecisionBeamCanvas({ className = "" }: { className?: string }) 
         roughness: 0.3,
         metalness: 0.4,
         transparent: true,
-        opacity: 0.72 - idx * 0.12,
+        opacity: 0.78 - idx * 0.12,
       });
       const ring = new THREE.Mesh(torusGeo, torusMat);
       ring.rotation.x = Math.PI / 3 + idx * 0.55;
@@ -76,9 +76,9 @@ export function PrecisionBeamCanvas({ className = "" }: { className?: string }) 
 
     // Converging precision micro-beams to focal core
     const beamMat = new THREE.LineBasicMaterial({
-      color: 0x0e7c7b,
+      color: 0x0ea5e9,
       transparent: true,
-      opacity: 0.45,
+      opacity: 0.48,
     });
     const beamAngles = 12;
     for (let i = 0; i < beamAngles; i++) {
@@ -96,9 +96,9 @@ export function PrecisionBeamCanvas({ className = "" }: { className?: string }) 
     // Precision focal target core
     const coreGeo = new THREE.SphereGeometry(0.28, 32, 32);
     const coreMat = new THREE.MeshStandardMaterial({
-      color: 0xb6914c,
-      emissive: 0xb6914c,
-      emissiveIntensity: 0.45,
+      color: 0x9b528f,
+      emissive: 0x8b5cf6,
+      emissiveIntensity: 0.5,
       roughness: 0.2,
     });
     const core = new THREE.Mesh(coreGeo, coreMat);

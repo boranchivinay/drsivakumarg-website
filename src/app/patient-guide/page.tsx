@@ -53,35 +53,35 @@ export default function PatientGuidePage() {
 
   return (
     <div className="bg-white">
-      <section className="bg-[#FAF8F5] border-b border-[#E6E2DA] py-16 lg:py-22">
+      <section className="bg-[#FAF7FB] border-b border-[#E2E8F0] py-16 lg:py-22">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-5">
             <nav aria-label="Breadcrumb" className="text-xs text-[#64748B] flex items-center gap-2">
-              <Link href="/" className="hover:text-[#0B1F3A]">Home</Link>
+              <Link href="/" className="hover:text-[#0F172A]">Home</Link>
               <span>/</span>
-              <span className="text-[#0B1F3A] font-medium">Patient Guide</span>
+              <span className="text-[#0F172A] font-medium">Patient Guide</span>
             </nav>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0E7C7B]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">
               Patient Education &amp; Support
             </p>
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0B1F3A] leading-tight">
+            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0F172A] leading-tight">
               Your Radiation Therapy Journey, Explained Clearly
             </h1>
-            <p className="text-base text-[#3E4C5E] leading-relaxed">
+            <p className="text-base text-[#334155] leading-relaxed">
               Every step of precision radiation therapy is designed around safety, dignity, and
               comfort. This guide prepares you and your caregivers for what to expect from day one
               through recovery.
             </p>
             <Link
               href="/book-appointment"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#0B1F3A] text-white text-sm font-medium hover:bg-[#1A5A96]"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#9B528F] text-white text-sm font-medium hover:bg-[#7A3E72]"
             >
-              <Calendar className="w-4 h-4 text-[#B6914C]" />
+              <Calendar className="w-4 h-4 text-white/90" />
               <span>Schedule a Consultation</span>
             </Link>
           </div>
           <div className="lg:col-span-6">
-            <div className="rounded-3xl overflow-hidden border border-[#E6E2DA] bg-white">
+            <div className="rounded-3xl overflow-hidden border border-[#E2E8F0] bg-white">
               <img
                 src={settings.banner_04 || "/images/banners/04-patient-care.webp"}
                 alt="Dr. Siva Kumar G guiding a patient and family during consultation"
@@ -96,23 +96,23 @@ export default function PatientGuidePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {stages.map((s) => (
-              <div key={s.num} className="p-7 rounded-2xl bg-[#FAF8F5] border border-[#E6E2DA] space-y-3">
-                <span className="text-xs font-semibold tracking-widest text-[#B6914C]">{s.num}</span>
-                <h2 className="font-display text-xl font-semibold text-[#0B1F3A]">{s.title}</h2>
-                <p className="text-sm text-[#3E4C5E] leading-relaxed">{s.desc}</p>
+              <div key={s.num} className="p-7 rounded-2xl bg-[#FAF7FB] border border-[#E2E8F0] space-y-3">
+                <span className="text-xs font-semibold tracking-widest text-[#8B5CF6]">{s.num}</span>
+                <h2 className="font-display text-xl font-semibold text-[#0F172A]">{s.title}</h2>
+                <p className="text-sm text-[#334155] leading-relaxed">{s.desc}</p>
               </div>
             ))}
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="p-8 rounded-3xl border border-[#E6E2DA] bg-white space-y-4">
+            <div className="p-8 rounded-3xl border border-[#E2E8F0] bg-white space-y-4">
               <div className="flex items-center gap-2.5">
-                <ClipboardList className="w-5 h-5 text-[#1A5A96]" />
-                <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+                <ClipboardList className="w-5 h-5 text-[#9B528F]" />
+                <h2 className="font-display text-2xl font-semibold text-[#0F172A]">
                   General Supportive Care Tips
                 </h2>
               </div>
-              <ul className="space-y-3 text-sm text-[#3E4C5E]">
+              <ul className="space-y-3 text-sm text-[#334155]">
                 {[
                   "Prioritize gentle hydration and protein-rich, balanced home meals.",
                   "Rest when fatigued; light walking often helps maintain energy levels.",
@@ -120,28 +120,28 @@ export default function PatientGuidePage() {
                   "Inform your radiation nurse or doctor promptly about any new discomfort—early support keeps treatment comfortable.",
                 ].map((tip, i) => (
                   <li key={i} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#0E7C7B] mt-0.5 shrink-0" />
+                    <CheckCircle2 className="w-4 h-4 text-[#0EA5E9] mt-0.5 shrink-0" />
                     <span>{tip}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="p-8 rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] space-y-4">
+            <div className="p-8 rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] space-y-4">
               <div className="flex items-center gap-2.5">
-                <HeartHandshake className="w-5 h-5 text-[#0E7C7B]" />
-                <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+                <HeartHandshake className="w-5 h-5 text-[#0EA5E9]" />
+                <h2 className="font-display text-2xl font-semibold text-[#0F172A]">
                   Understanding Side Effects
                 </h2>
               </div>
-              <p className="text-sm text-[#3E4C5E] leading-relaxed">
+              <p className="text-sm text-[#334155] leading-relaxed">
                 Unlike systemic therapies that circulate throughout the whole body, external beam
                 radiation affects primarily the localized region being treated. Most acute side
                 effects—such as mild tiredness or temporary skin redness—build gradually during the
                 course and settle in the weeks after completion.
               </p>
-              <div className="p-4 rounded-xl bg-white border border-[#E6E2DA] flex items-start gap-2.5 text-xs text-[#3E4C5E]">
-                <ShieldCheck className="w-4 h-4 text-[#B6914C] mt-0.5 shrink-0" />
+              <div className="p-4 rounded-xl bg-white border border-[#E2E8F0] flex items-start gap-2.5 text-xs text-[#334155]">
+                <ShieldCheck className="w-4 h-4 text-[#8B5CF6] mt-0.5 shrink-0" />
                 <span>
                   Every patient responds differently. Your care team reviews site-specific
                   expectations and supportive medications before treatment begins.
@@ -151,7 +151,7 @@ export default function PatientGuidePage() {
           </div>
 
           <div className="max-w-4xl mx-auto space-y-8">
-            <h2 className="font-display text-3xl font-semibold text-[#0B1F3A] text-center">
+            <h2 className="font-display text-3xl font-semibold text-[#0F172A] text-center">
               Frequently Asked Questions
             </h2>
             <FaqAccordion items={faqs} />

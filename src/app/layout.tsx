@@ -84,7 +84,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${jakarta.variable} ${cormorant.variable}`}
     >
-      <body className="min-h-screen flex flex-col bg-white text-[#0B1F3A] antialiased">
+      <body className="min-h-screen flex flex-col bg-white text-[#0F172A] antialiased">
         <JsonLd data={physicianSchema} />
 
         {settings.ga4_id && (

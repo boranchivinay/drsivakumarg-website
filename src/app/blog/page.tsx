@@ -18,17 +18,17 @@ export default function BlogListPage() {
 
   return (
     <div className="bg-white">
-      <section className="bg-[#FAF8F5] border-b border-[#E6E2DA] py-16 lg:py-20">
+      <section className="bg-[#FAF7FB] border-b border-[#E2E8F0] py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <nav aria-label="Breadcrumb" className="text-xs text-[#64748B] flex items-center gap-2">
-            <Link href="/" className="hover:text-[#0B1F3A]">Home</Link>
+            <Link href="/" className="hover:text-[#0F172A]">Home</Link>
             <span>/</span>
-            <span className="text-[#0B1F3A] font-medium">Blog</span>
+            <span className="text-[#0F172A] font-medium">Blog</span>
           </nav>
-          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0B1F3A]">
+          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0F172A]">
             Oncology Insights &amp; Patient Education
           </h1>
-          <p className="text-base text-[#3E4C5E] max-w-2xl leading-relaxed">
+          <p className="text-base text-[#334155] max-w-2xl leading-relaxed">
             Clear, evidence-based articles helping patients and families understand modern radiation
             therapy, preparation steps, and supportive care.
           </p>
@@ -44,7 +44,7 @@ export default function BlogListPage() {
                 href={`/blog/${post.slug}`}
                 className="editorial-card rounded-2xl overflow-hidden flex flex-col group"
               >
-                <div className="aspect-[16/9] bg-[#FAF8F5] overflow-hidden">
+                <div className="aspect-[16/9] bg-[#FAF7FB] overflow-hidden">
                   <img
                     src={post.featured_image}
                     alt={post.title}
@@ -54,7 +54,7 @@ export default function BlogListPage() {
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                   <div className="space-y-2.5">
                     <div className="flex items-center justify-between text-[11px]">
-                      <span className="font-semibold uppercase tracking-wider text-[#0E7C7B]">
+                      <span className="font-semibold uppercase tracking-wider text-[#0EA5E9]">
                         {post.category}
                       </span>
                       {post.published_at && (
@@ -68,12 +68,12 @@ export default function BlogListPage() {
                         </span>
                       )}
                     </div>
-                    <h2 className="font-display text-xl font-semibold text-[#0B1F3A] group-hover:text-[#1A5A96] leading-snug">
+                    <h2 className="font-display text-xl font-semibold text-[#0F172A] group-hover:text-[#9B528F] leading-snug">
                       {post.title}
                     </h2>
-                    <p className="text-sm text-[#3E4C5E] leading-relaxed">{post.excerpt}</p>
+                    <p className="text-sm text-[#334155] leading-relaxed">{post.excerpt}</p>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1A5A96]">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#9B528F]">
                     <span>Read Full Article</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>

@@ -39,11 +39,11 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
   return (
     <header className="sticky top-0 z-50 w-full">
       {/* Slim Announcement Bar */}
-      <div className="bg-[#0B1F3A] text-white/90 text-xs py-2 overflow-hidden border-b border-white/10">
+      <div className="brand-gradient-bg text-white text-xs py-2 overflow-hidden border-b border-white/10">
         <div className="announcement-track items-center gap-10">
           {[...items, ...items].map((text, idx) => (
             <span key={idx} className="inline-flex items-center gap-3 whitespace-nowrap px-4">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#B6914C]" aria-hidden="true" />
+              <span className="h-1.5 w-1.5 rounded-full bg-white/80" aria-hidden="true" />
               <span className="tracking-wide font-normal">{text}</span>
             </span>
           ))}
@@ -51,7 +51,7 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
       </div>
 
       {/* Main Navigation */}
-      <div className="glass-nav border-b border-[#E6E2DA]/80">
+      <div className="glass-nav border-b border-[#E2E8F0]/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-4">
           <Link
             href="/"
@@ -79,8 +79,8 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
                   href={item.href}
                   className={`px-2.5 py-2 rounded-full text-[13px] font-medium whitespace-nowrap transition-colors ${
                     active
-                      ? "text-[#1A5A96] bg-[#1A5A96]/8"
-                      : "text-[#0B1F3A]/80 hover:text-[#0B1F3A] hover:bg-[#FAF8F5]"
+                      ? "text-[#9B528F] bg-[#9B528F]/8"
+                      : "text-[#0F172A]/80 hover:text-[#0F172A] hover:bg-[#FAF7FB]"
                   }`}
                 >
                   {item.label}
@@ -93,16 +93,16 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
           <div className="hidden md:flex items-center gap-2.5 shrink-0">
             <a
               href={telHref}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[13px] font-medium text-[#0B1F3A] border border-[#E6E2DA] bg-white hover:border-[#1A5A96]/40 hover:text-[#1A5A96] transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[13px] font-medium text-[#0F172A] border border-[#E2E8F0] bg-white hover:border-[#9B528F]/40 hover:text-[#9B528F] transition-colors"
             >
-              <Phone className="w-3.5 h-3.5 text-[#0E7C7B]" />
+              <Phone className="w-3.5 h-3.5 text-[#0EA5E9]" />
               <span>{phonePrimary}</span>
             </a>
             <Link
               href="/book-appointment"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium bg-[#0B1F3A] text-white hover:bg-[#1A5A96] transition-colors shadow-sm"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium bg-[#9B528F] text-white hover:bg-[#7A3E72] transition-colors shadow-sm"
             >
-              <Calendar className="w-3.5 h-3.5 text-[#B6914C]" />
+              <Calendar className="w-3.5 h-3.5 text-white/90" />
               <span>Book Appointment</span>
             </Link>
           </div>
@@ -112,13 +112,13 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
             <a
               href={telHref}
               aria-label="Call Dr. Siva Kumar G clinic"
-              className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-[#E6E2DA] bg-white text-[#0B1F3A]"
+              className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-[#E2E8F0] bg-white text-[#0F172A]"
             >
-              <Phone className="w-4 h-4 text-[#0E7C7B]" />
+              <Phone className="w-4 h-4 text-[#0EA5E9]" />
             </a>
             <Link
               href="/book-appointment"
-              className="md:hidden inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium bg-[#0B1F3A] text-white"
+              className="md:hidden inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium bg-[#0F172A] text-white"
             >
               Book
             </Link>
@@ -127,7 +127,7 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileOpen}
-              className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-[#E6E2DA] bg-white text-[#0B1F3A] hover:bg-[#FAF8F5]"
+              className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-[#E2E8F0] bg-white text-[#0F172A] hover:bg-[#FAF7FB]"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -137,7 +137,7 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
 
       {/* Mobile / Tablet Drawer */}
       {mobileOpen && (
-        <div className="xl:hidden bg-white border-b border-[#E6E2DA] shadow-xl">
+        <div className="xl:hidden bg-white border-b border-[#E2E8F0] shadow-xl">
           <nav
             aria-label="Mobile Navigation"
             className="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1"
@@ -154,8 +154,8 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium ${
                     active
-                      ? "bg-[#FAF8F5] text-[#1A5A96]"
-                      : "text-[#0B1F3A] hover:bg-[#FAF8F5]"
+                      ? "bg-[#FAF7FB] text-[#9B528F]"
+                      : "text-[#0F172A] hover:bg-[#FAF7FB]"
                   }`}
                 >
                   <span>{item.label}</span>
@@ -163,20 +163,20 @@ export function SiteHeader({ phonePrimary, announcementItems }: SiteHeaderProps)
                 </Link>
               );
             })}
-            <div className="pt-3 mt-2 border-t border-[#E6E2DA] grid grid-cols-2 gap-2.5">
+            <div className="pt-3 mt-2 border-t border-[#E2E8F0] grid grid-cols-2 gap-2.5">
               <a
                 href={telHref}
-                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl border border-[#E6E2DA] text-sm font-medium text-[#0B1F3A]"
+                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl border border-[#E2E8F0] text-sm font-medium text-[#0F172A]"
               >
-                <Phone className="w-4 h-4 text-[#0E7C7B]" />
+                <Phone className="w-4 h-4 text-[#0EA5E9]" />
                 <span>Call Clinic</span>
               </a>
               <Link
                 href="/book-appointment"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#0B1F3A] text-white text-sm font-medium"
+                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#0F172A] text-white text-sm font-medium"
               >
-                <Calendar className="w-4 h-4 text-[#B6914C]" />
+                <Calendar className="w-4 h-4 text-white/90" />
                 <span>Book Visit</span>
               </Link>
             </div>

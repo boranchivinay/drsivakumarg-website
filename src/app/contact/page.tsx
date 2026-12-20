@@ -26,17 +26,17 @@ export default function ContactPage() {
 
   return (
     <div className="bg-white">
-      <section className="bg-[#FAF8F5] border-b border-[#E6E2DA] py-16 lg:py-20">
+      <section className="bg-[#FAF7FB] border-b border-[#E2E8F0] py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <nav aria-label="Breadcrumb" className="text-xs text-[#64748B] flex items-center gap-2">
-            <Link href="/" className="hover:text-[#0B1F3A]">Home</Link>
+            <Link href="/" className="hover:text-[#0F172A]">Home</Link>
             <span>/</span>
-            <span className="text-[#0B1F3A] font-medium">Contact</span>
+            <span className="text-[#0F172A] font-medium">Contact</span>
           </nav>
-          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0B1F3A]">
+          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0F172A]">
             Contact &amp; Consultation Desk
           </h1>
-          <p className="text-base text-[#3E4C5E] max-w-2xl">
+          <p className="text-base text-[#334155] max-w-2xl">
             Reach out for Radiation Oncology consultations, treatment planning enquiries, or
             second opinions at Omega Hospitals, Banjara Hills, Hyderabad.
           </p>
@@ -46,22 +46,22 @@ export default function ContactPage() {
       <section className="py-16 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 space-y-6">
-            <div className="p-7 rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] space-y-5 text-sm text-[#3E4C5E]">
+            <div className="p-7 rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] space-y-5 text-sm text-[#334155]">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-[#1A5A96] mt-0.5 shrink-0" />
+                <MapPin className="w-5 h-5 text-[#9B528F] mt-0.5 shrink-0" />
                 <div>
-                  <h2 className="font-display font-semibold text-[#0B1F3A]">Hospital Location</h2>
+                  <h2 className="font-display font-semibold text-[#0F172A]">Hospital Location</h2>
                   <p className="mt-1">{settings.hospital_name}</p>
                   <p className="mt-0.5">{settings.hospital_address}</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-[#0E7C7B] mt-0.5 shrink-0" />
+                <Phone className="w-5 h-5 text-[#0EA5E9] mt-0.5 shrink-0" />
                 <div>
-                  <h2 className="font-display font-semibold text-[#0B1F3A]">Phone</h2>
+                  <h2 className="font-display font-semibold text-[#0F172A]">Phone</h2>
                   <p className="mt-1">
                     Direct:{" "}
-                    <a href={`tel:${phone.replace(/[^+\d]/g, "")}`} className="text-[#1A5A96] hover:underline">
+                    <a href={`tel:${phone.replace(/[^+\d]/g, "")}`} className="text-[#9B528F] hover:underline">
                       {phone}
                     </a>
                   </p>
@@ -69,18 +69,18 @@ export default function ContactPage() {
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-[#1A5A96] mt-0.5 shrink-0" />
+                <Mail className="w-5 h-5 text-[#9B528F] mt-0.5 shrink-0" />
                 <div>
-                  <h2 className="font-display font-semibold text-[#0B1F3A]">Email</h2>
-                  <a href={`mailto:${settings.email_primary}`} className="text-[#1A5A96] hover:underline mt-1 block">
+                  <h2 className="font-display font-semibold text-[#0F172A]">Email</h2>
+                  <a href={`mailto:${settings.email_primary}`} className="text-[#9B528F] hover:underline mt-1 block">
                     {settings.email_primary}
                   </a>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Clock className="w-5 h-5 text-[#B6914C] mt-0.5 shrink-0" />
+                <Clock className="w-5 h-5 text-[#8B5CF6] mt-0.5 shrink-0" />
                 <div>
-                  <h2 className="font-display font-semibold text-[#0B1F3A]">Consultation Hours</h2>
+                  <h2 className="font-display font-semibold text-[#0F172A]">Consultation Hours</h2>
                   <p className="mt-1">{settings.opd_hours}</p>
                 </div>
               </div>
@@ -90,15 +90,15 @@ export default function ContactPage() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#0E7C7B] hover:bg-[#0B6665] text-white text-sm font-medium transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white text-sm font-medium transition-colors"
             >
               <MessageCircle className="w-4 h-4" />
               <span>Chat on WhatsApp for Appointments</span>
             </a>
           </div>
 
-          <div className="lg:col-span-7 rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] p-6 sm:p-10">
-            <h2 className="font-display text-2xl font-semibold text-[#0B1F3A] mb-5">
+          <div className="lg:col-span-7 rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] p-6 sm:p-10">
+            <h2 className="font-display text-2xl font-semibold text-[#0F172A] mb-5">
               Send an Appointment Enquiry
             </h2>
             <AppointmentForm sourcePage="/contact" />

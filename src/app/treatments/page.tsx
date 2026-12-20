@@ -19,17 +19,17 @@ export default function TreatmentsHubPage() {
 
   return (
     <div className="bg-white">
-      <section className="bg-[#FAF8F5] border-b border-[#E6E2DA] py-16 lg:py-20">
+      <section className="bg-[#FAF7FB] border-b border-[#E2E8F0] py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <nav aria-label="Breadcrumb" className="text-xs text-[#64748B] flex items-center gap-2">
-            <Link href="/" className="hover:text-[#0B1F3A]">Home</Link>
+            <Link href="/" className="hover:text-[#0F172A]">Home</Link>
             <span>/</span>
-            <span className="text-[#0B1F3A] font-medium">Treatment Technologies</span>
+            <span className="text-[#0F172A] font-medium">Treatment Technologies</span>
           </nav>
-          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0B1F3A]">
+          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0F172A]">
             Radiation Treatment Technologies
           </h1>
-          <p className="text-base text-[#3E4C5E] max-w-3xl leading-relaxed">
+          <p className="text-base text-[#334155] max-w-3xl leading-relaxed">
             Explore our comprehensive spectrum of external beam, stereotactic, robotic radiosurgery,
             motion-managed, and internal brachytherapy techniques. Clinical suitability is
             determined individually during consultation.
@@ -41,8 +41,8 @@ export default function TreatmentsHubPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           {categories.map((cat) => (
             <div key={cat} className="space-y-6">
-              <div className="border-b border-[#E6E2DA] pb-3">
-                <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">{cat}</h2>
+              <div className="border-b border-[#E2E8F0] pb-3">
+                <h2 className="font-display text-2xl font-semibold text-[#0F172A]">{cat}</h2>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {treatments
@@ -53,7 +53,7 @@ export default function TreatmentsHubPage() {
                       href={`/treatments/${t.slug}`}
                       className="editorial-card rounded-2xl overflow-hidden flex flex-col group"
                     >
-                      <div className="aspect-[16/9] bg-[#FAF8F5] overflow-hidden">
+                      <div className="aspect-[16/9] bg-[#FAF7FB] overflow-hidden">
                         <img
                           src={t.hero_image}
                           alt={t.name}
@@ -62,12 +62,12 @@ export default function TreatmentsHubPage() {
                       </div>
                       <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                         <div className="space-y-2">
-                          <h3 className="font-display text-lg font-semibold text-[#0B1F3A] group-hover:text-[#1A5A96]">
+                          <h3 className="font-display text-lg font-semibold text-[#0F172A] group-hover:text-[#9B528F]">
                             {t.name}
                           </h3>
-                          <p className="text-sm text-[#3E4C5E] leading-relaxed">{t.summary}</p>
+                          <p className="text-sm text-[#334155] leading-relaxed">{t.summary}</p>
                         </div>
-                        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1A5A96]">
+                        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#9B528F]">
                           <span>Read Complete Guide</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </span>

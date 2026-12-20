@@ -47,27 +47,27 @@ export default async function CancerDetailPage({
         }}
       />
 
-      <section className="bg-[#FAF8F5] border-b border-[#E6E2DA] py-14 lg:py-20">
+      <section className="bg-[#FAF7FB] border-b border-[#E2E8F0] py-14 lg:py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <nav aria-label="Breadcrumb" className="text-xs text-[#64748B] flex items-center gap-2">
-            <Link href="/" className="hover:text-[#0B1F3A]">Home</Link>
+            <Link href="/" className="hover:text-[#0F172A]">Home</Link>
             <span>/</span>
-            <Link href="/cancers" className="hover:text-[#0B1F3A]">Cancer Types</Link>
+            <Link href="/cancers" className="hover:text-[#0F172A]">Cancer Types</Link>
             <span>/</span>
-            <span className="text-[#0B1F3A] font-medium">{cancer.name}</span>
+            <span className="text-[#0F172A] font-medium">{cancer.name}</span>
           </nav>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0E7C7B]">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">
             Patient Education Guide
           </p>
-          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0B1F3A]">
+          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#0F172A]">
             {cancer.name}
           </h1>
-          <p className="text-base sm:text-lg text-[#3E4C5E] leading-relaxed">{cancer.summary}</p>
+          <p className="text-base sm:text-lg text-[#334155] leading-relaxed">{cancer.summary}</p>
           <div className="flex flex-wrap gap-2 pt-1">
             {cancer.common_techniques.map((t) => (
               <span
                 key={t}
-                className="text-xs font-medium px-3 py-1 rounded-full bg-white border border-[#E6E2DA] text-[#0B1F3A]"
+                className="text-xs font-medium px-3 py-1 rounded-full bg-white border border-[#E2E8F0] text-[#0F172A]"
               >
                 {t}
               </span>
@@ -79,54 +79,54 @@ export default async function CancerDetailPage({
       <section className="py-16 lg:py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="space-y-3">
-            <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">Overview</h2>
-            <p className="text-base text-[#3E4C5E] leading-relaxed">{cancer.overview}</p>
+            <h2 className="font-display text-2xl font-semibold text-[#0F172A]">Overview</h2>
+            <p className="text-base text-[#334155] leading-relaxed">{cancer.overview}</p>
           </div>
 
-          <div className="p-7 rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] space-y-3">
-            <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+          <div className="p-7 rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] space-y-3">
+            <h2 className="font-display text-2xl font-semibold text-[#0F172A]">
               Role of Radiation Therapy
             </h2>
-            <p className="text-base text-[#3E4C5E] leading-relaxed">{cancer.role_of_radiation}</p>
+            <p className="text-base text-[#334155] leading-relaxed">{cancer.role_of_radiation}</p>
           </div>
 
           <div className="space-y-4">
-            <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+            <h2 className="font-display text-2xl font-semibold text-[#0F172A]">
               What Patients Can Expect
             </h2>
-            <ul className="space-y-3 text-sm sm:text-[15px] text-[#3E4C5E]">
+            <ul className="space-y-3 text-sm sm:text-[15px] text-[#334155]">
               {cancer.what_to_expect.map((item, i) => (
                 <li key={i} className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#0E7C7B] mt-1 shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0EA5E9] mt-1 shrink-0" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl border border-[#E6E2DA] flex items-start gap-3">
-            <ShieldCheck className="w-5 h-5 text-[#1A5A96] mt-0.5 shrink-0" />
-            <div className="text-sm text-[#3E4C5E] space-y-1">
-              <p className="font-semibold text-[#0B1F3A]">Multidisciplinary Decision-Making</p>
+          <div className="p-6 rounded-2xl border border-[#E2E8F0] flex items-start gap-3">
+            <ShieldCheck className="w-5 h-5 text-[#9B528F] mt-0.5 shrink-0" />
+            <div className="text-sm text-[#334155] space-y-1">
+              <p className="font-semibold text-[#0F172A]">Multidisciplinary Decision-Making</p>
               <p>{cancer.multidisciplinary_note}</p>
             </div>
           </div>
 
           {cancer.faqs.length > 0 && (
             <div className="space-y-5">
-              <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+              <h2 className="font-display text-2xl font-semibold text-[#0F172A]">
                 Frequently Asked Questions
               </h2>
               <FaqAccordion items={cancer.faqs.map((f) => ({ question: f.q, answer: f.a }))} />
             </div>
           )}
 
-          <div className="rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] p-6 sm:p-10 space-y-5">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#1A5A96]">
+          <div className="rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] p-6 sm:p-10 space-y-5">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#9B528F]">
               <Calendar className="w-4 h-4" />
               <span>Personalized Clinical Opinion</span>
             </div>
-            <h2 className="font-display text-2xl font-semibold text-[#0B1F3A]">
+            <h2 className="font-display text-2xl font-semibold text-[#0F172A]">
               Book a Consultation for {cancer.name}
             </h2>
             <AppointmentForm

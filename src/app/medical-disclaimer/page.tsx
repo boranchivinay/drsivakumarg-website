@@ -9,8 +9,8 @@ export const metadata: Metadata = {
 export default function MedicalDisclaimerPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 space-y-6">
-      <h1 className="font-display text-4xl font-semibold text-[#0B1F3A]">Medical Disclaimer</h1>
-      <div className="space-y-4 text-sm sm:text-base text-[#3E4C5E] leading-relaxed">
+      <h1 className="font-display text-4xl font-semibold text-[#0F172A]">Medical Disclaimer</h1>
+      <div className="space-y-4 text-sm sm:text-base text-[#334155] leading-relaxed">
         <p>
           All educational content on drsivakumarg.com—including articles on radiation oncology
           techniques, cancer types, and treatment preparation—is intended strictly for general

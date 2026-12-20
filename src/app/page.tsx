@@ -52,7 +52,7 @@ export default function HomePage() {
   return (
     <div className="bg-white">
       {/* SECTION 3: CINEMATIC HERO BANNER */}
-      <section className="relative overflow-hidden bg-[#FAF8F5] border-b border-[#E6E2DA]">
+      <section className="relative overflow-hidden bg-[#FAF7FB] border-b border-[#E2E8F0]">
         <div className="relative max-w-[1440px] mx-auto min-h-[580px] lg:min-h-[680px] flex items-center">
           {/* Background Hero Image (Doctor on right, clean negative space on left) */}
           <div className="absolute inset-0">
@@ -62,22 +62,22 @@ export default function HomePage() {
               className="w-full h-full object-cover object-[72%_20%] sm:object-[78%_20%] lg:object-right"
             />
             {/* Editorial luminance gradient preserving doctor clarity on right & crisp text readability on left */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#FAF8F5] via-[#FAF8F5]/92 sm:via-[#FAF8F5]/82 to-transparent lg:w-[68%]" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#FAF8F5] via-transparent to-transparent sm:hidden" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#FAF7FB] via-[#FAF7FB]/92 sm:via-[#FAF7FB]/82 to-transparent lg:w-[68%]" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#FAF7FB] via-transparent to-transparent sm:hidden" />
           </div>
 
           <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
             <div className="max-w-xl lg:max-w-2xl space-y-6">
-              <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#1A5A96]">
+              <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#9B528F]">
                 {settings.designation || "HOD & Consultant Radiation Oncologist"} · Omega Hospitals, Hyderabad
               </p>
 
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold text-[#0B1F3A] leading-[1.08] tracking-[-0.025em]">
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold text-[#0F172A] leading-[1.08] tracking-[-0.025em]">
                 {settings.hero_heading ||
                   "Advanced Radiation Oncology. Precision in Every Treatment."}
               </h1>
 
-              <p className="text-base sm:text-lg text-[#3E4C5E] leading-relaxed max-w-xl">
+              <p className="text-base sm:text-lg text-[#334155] leading-relaxed max-w-xl">
                 {settings.hero_subheading ||
                   "Personalised cancer care through advanced radiation therapy, precision treatment planning and a compassionate approach."}
               </p>
@@ -85,34 +85,34 @@ export default function HomePage() {
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Link
                   href="/book-appointment"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#0B1F3A] text-white text-sm font-medium hover:bg-[#1A5A96] transition-colors shadow-sm"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#9B528F] text-white text-sm font-medium hover:bg-[#7A3E72] transition-colors shadow-sm"
                 >
-                  <Calendar className="w-4 h-4 text-[#B6914C]" />
+                  <Calendar className="w-4 h-4 text-white/90" />
                   <span>Book Consultation</span>
                 </Link>
                 <a
                   href={telHref}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-[#0B1F3A] border border-[#E6E2DA] text-sm font-medium hover:border-[#1A5A96]/40 hover:text-[#1A5A96] transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-[#0F172A] border border-[#E2E8F0] text-sm font-medium hover:border-[#9B528F]/40 hover:text-[#9B528F] transition-colors"
                 >
-                  <Phone className="w-4 h-4 text-[#0E7C7B]" />
+                  <Phone className="w-4 h-4 text-[#0EA5E9]" />
                   <span>{phone}</span>
                 </a>
                 <Link
                   href="/treatments"
-                  className="inline-flex items-center gap-1.5 px-4 py-3 text-sm font-medium text-[#1A5A96] hover:text-[#0B1F3A] transition-colors"
+                  className="inline-flex items-center gap-1.5 px-4 py-3 text-sm font-medium text-[#9B528F] hover:text-[#0F172A] transition-colors"
                 >
                   <span>Explore Technologies</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
 
-              <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#3E4C5E] border-t border-[#E6E2DA]/80 max-w-lg">
+              <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#334155] border-t border-[#E2E8F0]/80 max-w-lg">
                 <span>
-                  <strong className="text-[#0B1F3A]">Qualifications:</strong>{" "}
+                  <strong className="text-[#0F172A]">Qualifications:</strong>{" "}
                   {settings.qualifications || "MBBS, MD (Radiotherapy)"}
                 </span>
                 <span>
-                  <strong className="text-[#0B1F3A]">Hospital:</strong> Omega Hospitals, Banjara Hills
+                  <strong className="text-[#0F172A]">Hospital:</strong> Omega Hospitals, Banjara Hills
                 </span>
               </div>
             </div>
@@ -125,22 +125,22 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             <EditorialReveal className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden bg-[#FAF8F5] border border-[#E6E2DA] p-6 sm:p-8">
+              <div className="relative rounded-3xl overflow-hidden bg-[#FAF7FB] border border-[#E2E8F0] p-6 sm:p-8">
                 <img
                   src="/images/doctor/dr-siva-kumar-portrait.webp"
                   alt="Dr. Siva Kumar G — MBBS, MD (Radiotherapy), Radiation Oncologist"
                   className="w-full max-w-sm mx-auto rounded-2xl object-cover"
                 />
-                <div className="mt-6 pt-5 border-t border-[#E6E2DA] flex items-center justify-between gap-4">
+                <div className="mt-6 pt-5 border-t border-[#E2E8F0] flex items-center justify-between gap-4">
                   <div>
-                    <p className="font-display font-semibold text-[#0B1F3A]">
+                    <p className="font-display font-semibold text-[#0F172A]">
                       {settings.doctor_name || "Dr. Siva Kumar G"}
                     </p>
                     <p className="text-xs text-[#4A5568]">
                       {settings.qualifications || "MBBS, MD (Radiotherapy)"}
                     </p>
                   </div>
-                  <span className="text-[11px] font-medium uppercase tracking-wider px-3 py-1 rounded-full bg-[#0B1F3A]/5 text-[#0B1F3A]">
+                  <span className="text-[11px] font-medium uppercase tracking-wider px-3 py-1 rounded-full bg-[#0F172A]/5 text-[#0F172A]">
                     Radiation Oncology
                   </span>
                 </div>
@@ -148,26 +148,26 @@ export default function HomePage() {
             </EditorialReveal>
 
             <EditorialReveal delay={0.1} className="lg:col-span-7 space-y-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0E7C7B]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">
                 Meet Your Specialist
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A] leading-tight">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A] leading-tight">
                 Clinical precision guided by clarity, ethics, and human care.
               </h2>
-              <p className="text-base text-[#3E4C5E] leading-relaxed">
+              <p className="text-base text-[#334155] leading-relaxed">
                 Dr. Siva Kumar G serves as{" "}
-                <strong className="text-[#0B1F3A]">
+                <strong className="text-[#0F172A]">
                   {settings.designation || "HOD & Consultant Radiation Oncologist"}
                 </strong>{" "}
                 at{" "}
-                <strong className="text-[#0B1F3A]">
+                <strong className="text-[#0F172A]">
                   {settings.hospital_name || "Omega Hospitals, Banjara Hills, Hyderabad"}
                 </strong>
                 . With {settings.experience_summary?.toLowerCase() || "extensive clinical experience in radiation oncology"},
                 he leads precision radiotherapy planning across modern external beam, stereotactic,
                 robotic radiosurgery, and image-guided brachytherapy modalities.
               </p>
-              <p className="font-editorial italic text-xl text-[#1A5A96] border-l-2 border-[#B6914C] pl-5 py-1">
+              <p className="font-editorial italic text-xl text-[#9B528F] border-l-2 border-[#8B5CF6] pl-5 py-1">
                 &ldquo;Every treatment plan is designed around the person—not just the scan.
                 Protecting healthy organs and preserving daily dignity matter as much as targeting
                 the tumour.&rdquo;
@@ -199,14 +199,14 @@ export default function HomePage() {
                 ].map((cred, i) => (
                   <div
                     key={i}
-                    className="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6E2DA] flex items-start gap-3.5"
+                    className="p-4 rounded-2xl bg-[#FAF7FB] border border-[#E2E8F0] flex items-start gap-3.5"
                   >
-                    <cred.icon className="w-5 h-5 text-[#1A5A96] mt-0.5 shrink-0" />
+                    <cred.icon className="w-5 h-5 text-[#9B528F] mt-0.5 shrink-0" />
                     <div>
-                      <h3 className="font-display text-sm font-semibold text-[#0B1F3A]">
+                      <h3 className="font-display text-sm font-semibold text-[#0F172A]">
                         {cred.title}
                       </h3>
-                      <p className="text-xs text-[#3E4C5E] mt-0.5 leading-relaxed">{cred.desc}</p>
+                      <p className="text-xs text-[#334155] mt-0.5 leading-relaxed">{cred.desc}</p>
                     </div>
                   </div>
                 ))}
@@ -215,7 +215,7 @@ export default function HomePage() {
               <div className="pt-2">
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-[#1A5A96] hover:text-[#0B1F3A] transition-colors"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-[#9B528F] hover:text-[#0F172A] transition-colors"
                 >
                   <span>Read Full Professional Profile</span>
                   <ArrowRight className="w-4 h-4" />
@@ -227,22 +227,22 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 6: RADIATION ONCOLOGY OVERVIEW + THREE.JS VISUALIZATION */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F5] border-y border-[#E6E2DA]">
+      <section className="py-20 lg:py-28 bg-[#FAF7FB] border-y border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <EditorialReveal className="lg:col-span-6 space-y-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1A5A96]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9B528F]">
                 Precision Radiation Oncology
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A] leading-tight">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A] leading-tight">
                 Sub-millimeter beam sculpting that respects healthy anatomy.
               </h2>
-              <p className="text-base text-[#3E4C5E] leading-relaxed">
+              <p className="text-base text-[#334155] leading-relaxed">
                 Modern radiation therapy combines multi-modality imaging (CT, MRI, PET-CT),
                 computer-optimized intensity modulation, and real-time motion tracking to deliver
                 curative or symptom-relieving doses with extraordinary conformality.
               </p>
-              <ul className="space-y-3 text-sm text-[#0B1F3A]">
+              <ul className="space-y-3 text-sm text-[#0F172A]">
                 {[
                   "Individualized 3D target and organ-at-risk contouring",
                   "Daily image guidance (IGRT) verifying internal alignment before delivery",
@@ -250,7 +250,7 @@ export default function HomePage() {
                   "Independent medical physics quality assurance prior to every treatment",
                 ].map((pt, idx) => (
                   <li key={idx} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#0E7C7B] mt-0.5 shrink-0" />
+                    <CheckCircle2 className="w-4 h-4 text-[#0EA5E9] mt-0.5 shrink-0" />
                     <span>{pt}</span>
                   </li>
                 ))}
@@ -258,7 +258,7 @@ export default function HomePage() {
               <div className="pt-2">
                 <Link
                   href="/radiation-oncology"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0B1F3A] text-white text-sm font-medium hover:bg-[#1A5A96] transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#9B528F] text-white text-sm font-medium hover:bg-[#7A3E72] transition-colors"
                 >
                   <span>Explore Radiation Oncology</span>
                   <ArrowRight className="w-4 h-4" />
@@ -267,14 +267,14 @@ export default function HomePage() {
             </EditorialReveal>
 
             <EditorialReveal delay={0.1} className="lg:col-span-6">
-              <div className="rounded-3xl bg-white border border-[#E6E2DA] overflow-hidden shadow-sm">
-                <div className="h-[340px] sm:h-[380px] relative bg-gradient-to-b from-[#FAF8F5] to-white">
+              <div className="rounded-3xl bg-white border border-[#E2E8F0] overflow-hidden shadow-sm">
+                <div className="h-[340px] sm:h-[380px] relative bg-gradient-to-b from-[#FAF7FB] to-white">
                   <PrecisionBeamCanvas />
-                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between px-4 py-2.5 rounded-2xl bg-white/90 backdrop-blur border border-[#E6E2DA] text-xs text-[#3E4C5E]">
-                    <span className="font-medium text-[#0B1F3A]">
+                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between px-4 py-2.5 rounded-2xl bg-white/90 backdrop-blur border border-[#E2E8F0] text-xs text-[#334155]">
+                    <span className="font-medium text-[#0F172A]">
                       Interactive 3D Multi-Angle Beam Convergence
                     </span>
-                    <span className="text-[#0E7C7B] font-medium">IMRT · VMAT · SRS</span>
+                    <span className="text-[#0EA5E9] font-medium">IMRT · VMAT · SRS</span>
                   </div>
                 </div>
               </div>
@@ -283,7 +283,7 @@ export default function HomePage() {
 
           {/* Full-width Banner 02 Showcase */}
           <EditorialReveal>
-            <div className="relative rounded-3xl overflow-hidden border border-[#E6E2DA] bg-white">
+            <div className="relative rounded-3xl overflow-hidden border border-[#E2E8F0] bg-white">
               <img
                 src={settings.banner_02 || "/images/banners/02-radiation-oncology.webp"}
                 alt="Advanced modern linear accelerator radiation oncology treatment suite"
@@ -291,16 +291,16 @@ export default function HomePage() {
               />
               <div className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#0E7C7B]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#0EA5E9]">
                     Modern Clinical Environment
                   </p>
-                  <p className="font-display text-lg sm:text-xl font-semibold text-[#0B1F3A] mt-1">
+                  <p className="font-display text-lg sm:text-xl font-semibold text-[#0F172A] mt-1">
                     Outpatient, non-invasive precision radiotherapy designed for patient comfort.
                   </p>
                 </div>
                 <Link
                   href="/patient-guide"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-[#1A5A96] hover:text-[#0B1F3A] shrink-0"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-[#9B528F] hover:text-[#0F172A] shrink-0"
                 >
                   <span>What to Expect</span>
                   <ArrowRight className="w-4 h-4" />
@@ -316,20 +316,20 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div className="max-w-2xl space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1A5A96]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9B528F]">
                 Treatment Modalities
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A]">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A]">
                 Advanced Radiation Treatment Technologies
               </h2>
-              <p className="text-base text-[#3E4C5E]">
+              <p className="text-base text-[#334155]">
                 Every modality is selected strictly according to clinical evidence, tumour
                 geometry, and organ-sparing safety requirements.
               </p>
             </div>
             <Link
               href="/treatments"
-              className="inline-flex items-center gap-2 text-sm font-medium text-[#1A5A96] hover:text-[#0B1F3A] shrink-0"
+              className="inline-flex items-center gap-2 text-sm font-medium text-[#9B528F] hover:text-[#0F172A] shrink-0"
             >
               <span>View All {treatments.length} Technologies</span>
               <ArrowRight className="w-4 h-4" />
@@ -344,15 +344,15 @@ export default function HomePage() {
                 className="editorial-card rounded-2xl p-6 flex flex-col justify-between group"
               >
                 <div className="space-y-3">
-                  <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0E7C7B]">
+                  <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0EA5E9]">
                     {t.category}
                   </span>
-                  <h3 className="font-display text-lg font-semibold text-[#0B1F3A] group-hover:text-[#1A5A96] transition-colors">
+                  <h3 className="font-display text-lg font-semibold text-[#0F172A] group-hover:text-[#9B528F] transition-colors">
                     {t.name}
                   </h3>
-                  <p className="text-sm text-[#3E4C5E] leading-relaxed">{t.summary}</p>
+                  <p className="text-sm text-[#334155] leading-relaxed">{t.summary}</p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[#E6E2DA]/70 flex items-center justify-between text-xs font-medium text-[#1A5A96]">
+                <div className="mt-6 pt-4 border-t border-[#E2E8F0]/70 flex items-center justify-between text-xs font-medium text-[#9B528F]">
                   <span>Learn how it works</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -363,17 +363,17 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 8: CANCER TYPES TREATED */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F5] border-y border-[#E6E2DA]">
+      <section className="py-20 lg:py-28 bg-[#FAF7FB] border-y border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
             <div className="lg:col-span-7 space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0E7C7B]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">
                 Site-Specific Oncology Education
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A]">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A]">
                 Cancer Types Treated with Precision Radiotherapy
               </h2>
-              <p className="text-base text-[#3E4C5E] max-w-2xl">
+              <p className="text-base text-[#334155] max-w-2xl">
                 Radiation therapy is not appropriate for every patient or every stage. Each care
                 plan is evaluated carefully alongside surgical and medical oncology colleagues.
               </p>
@@ -381,7 +381,7 @@ export default function HomePage() {
             <div className="lg:col-span-5 lg:text-right">
               <Link
                 href="/cancers"
-                className="inline-flex items-center gap-2 text-sm font-medium text-[#1A5A96] hover:text-[#0B1F3A]"
+                className="inline-flex items-center gap-2 text-sm font-medium text-[#9B528F] hover:text-[#0F172A]"
               >
                 <span>Explore All {cancers.length} Cancer Guides</span>
                 <ArrowRight className="w-4 h-4" />
@@ -397,14 +397,14 @@ export default function HomePage() {
                 className="editorial-card rounded-2xl p-5 flex flex-col justify-between group"
               >
                 <div>
-                  <h3 className="font-display text-base font-semibold text-[#0B1F3A] group-hover:text-[#1A5A96] transition-colors">
+                  <h3 className="font-display text-base font-semibold text-[#0F172A] group-hover:text-[#9B528F] transition-colors">
                     {c.name}
                   </h3>
-                  <p className="text-xs text-[#3E4C5E] mt-2 leading-relaxed line-clamp-3">
+                  <p className="text-xs text-[#334155] mt-2 leading-relaxed line-clamp-3">
                     {c.summary}
                   </p>
                 </div>
-                <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-[#0E7C7B]">
+                <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-[#0EA5E9]">
                   <span>Read guide</span>
                   <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
                 </span>
@@ -418,10 +418,10 @@ export default function HomePage() {
       <section className="py-20 lg:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="max-w-2xl space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B6914C]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8B5CF6]">
               Clinical Philosophy
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A]">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A]">
               Why Patients &amp; Families Trust Dr. Siva Kumar G
             </h2>
           </div>
@@ -450,14 +450,14 @@ export default function HomePage() {
               },
             ].map((item, idx) => (
               <EditorialReveal key={idx} delay={idx * 0.06}>
-                <div className="h-full p-6 rounded-2xl bg-[#FAF8F5] border border-[#E6E2DA] space-y-3">
-                  <div className="w-10 h-10 rounded-xl bg-white border border-[#E6E2DA] flex items-center justify-center">
-                    <item.icon className="w-5 h-5 text-[#1A5A96]" />
+                <div className="h-full p-6 rounded-2xl bg-[#FAF7FB] border border-[#E2E8F0] space-y-3">
+                  <div className="w-10 h-10 rounded-xl bg-white border border-[#E2E8F0] flex items-center justify-center">
+                    <item.icon className="w-5 h-5 text-[#9B528F]" />
                   </div>
-                  <h3 className="font-display text-base font-semibold text-[#0B1F3A]">
+                  <h3 className="font-display text-base font-semibold text-[#0F172A]">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-[#3E4C5E] leading-relaxed">{item.desc}</p>
+                  <p className="text-sm text-[#334155] leading-relaxed">{item.desc}</p>
                 </div>
               </EditorialReveal>
             ))}
@@ -466,11 +466,11 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 10 & 11: TREATMENT JOURNEY & PATIENT INFORMATION */}
-      <section className="py-20 lg:py-28 bg-[#0B1F3A] text-white">
+      <section className="py-20 lg:py-28 bg-[#0F172A] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B6914C]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8B5CF6]">
                 Step-by-Step Patient Journey
               </p>
               <h2 className="font-display text-3xl sm:text-4xl font-semibold leading-tight">
@@ -483,7 +483,7 @@ export default function HomePage() {
               <div className="pt-2 flex flex-wrap gap-3">
                 <Link
                   href="/patient-guide"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white text-[#0B1F3A] text-sm font-medium hover:bg-[#FAF8F5] transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white text-[#0F172A] text-sm font-medium hover:bg-[#FAF7FB] transition-colors"
                 >
                   <span>Read Complete Patient Guide</span>
                   <ArrowRight className="w-4 h-4" />
@@ -514,7 +514,7 @@ export default function HomePage() {
                 key={num}
                 className="p-5 rounded-2xl bg-white/5 border border-white/10 space-y-2.5"
               >
-                <span className="text-xs font-semibold tracking-widest text-[#B6914C]">{num}</span>
+                <span className="text-xs font-semibold tracking-widest text-[#8B5CF6]">{num}</span>
                 <h3 className="font-display text-base font-semibold text-white">{title}</h3>
                 <p className="text-xs text-slate-300 leading-relaxed">{desc}</p>
               </div>
@@ -524,11 +524,11 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 12 & 13: EXPERIENCE, ACHIEVEMENTS & CONSENTED PATIENT TESTIMONIALS */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F5] border-b border-[#E6E2DA]">
+      <section className="py-20 lg:py-28 bg-[#FAF7FB] border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6">
-              <div className="rounded-3xl overflow-hidden border border-[#E6E2DA] bg-white">
+              <div className="rounded-3xl overflow-hidden border border-[#E2E8F0] bg-white">
                 <img
                   src={settings.banner_05 || "/images/banners/05-cancer-treatment.webp"}
                   alt="Precision radiation oncology and multidisciplinary cancer care"
@@ -537,31 +537,31 @@ export default function HomePage() {
               </div>
             </div>
             <div className="lg:col-span-6 space-y-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1A5A96]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9B528F]">
                 Leadership &amp; Clinical Governance
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A] leading-tight">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A] leading-tight">
                 Dedicated to clinical excellence, education, and community awareness.
               </h2>
-              <p className="text-base text-[#3E4C5E] leading-relaxed">
+              <p className="text-base text-[#334155] leading-relaxed">
                 As Head of Department at Omega Hospitals, Hyderabad, Dr. Siva Kumar G combines
                 advanced technological leadership with continuous medical education, cancer
                 screening awareness, and ethical patient advocacy across Telangana and Andhra Pradesh.
               </p>
               <div className="grid grid-cols-2 gap-4 pt-2">
-                <div className="p-4 rounded-2xl bg-white border border-[#E6E2DA]">
-                  <p className="font-display text-lg font-semibold text-[#0B1F3A]">
+                <div className="p-4 rounded-2xl bg-white border border-[#E2E8F0]">
+                  <p className="font-display text-lg font-semibold text-[#0F172A]">
                     13+ Modalities
                   </p>
-                  <p className="text-xs text-[#3E4C5E] mt-1">
+                  <p className="text-xs text-[#334155] mt-1">
                     External beam, stereotactic, motion-gated &amp; brachytherapy care
                   </p>
                 </div>
-                <div className="p-4 rounded-2xl bg-white border border-[#E6E2DA]">
-                  <p className="font-display text-lg font-semibold text-[#0B1F3A]">
+                <div className="p-4 rounded-2xl bg-white border border-[#E2E8F0]">
+                  <p className="font-display text-lg font-semibold text-[#0F172A]">
                     Tumour Board Led
                   </p>
-                  <p className="text-xs text-[#3E4C5E] mt-1">
+                  <p className="text-xs text-[#334155] mt-1">
                     Balanced decisions with surgical &amp; medical oncology teams
                   </p>
                 </div>
@@ -570,17 +570,17 @@ export default function HomePage() {
           </div>
 
           {/* Consented Testimonials Module */}
-          <div className="rounded-3xl bg-white border border-[#E6E2DA] p-8 sm:p-10 space-y-6">
+          <div className="rounded-3xl bg-white border border-[#E2E8F0] p-8 sm:p-10 space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0E7C7B]">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">
                   Patient Voices
                 </p>
-                <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#0B1F3A] mt-1">
+                <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#0F172A] mt-1">
                   Patient Feedback &amp; Consented Stories
                 </h2>
               </div>
-              <span className="text-xs px-3.5 py-1.5 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] text-[#3E4C5E]">
+              <span className="text-xs px-3.5 py-1.5 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] text-[#334155]">
                 Published only with documented patient consent
               </span>
             </div>
@@ -590,28 +590,28 @@ export default function HomePage() {
                 {testimonials.map((item) => (
                   <blockquote
                     key={item.id}
-                    className="p-6 rounded-2xl bg-[#FAF8F5] border border-[#E6E2DA] flex flex-col justify-between space-y-4"
+                    className="p-6 rounded-2xl bg-[#FAF7FB] border border-[#E2E8F0] flex flex-col justify-between space-y-4"
                   >
-                    <p className="text-sm text-[#0B1F3A] leading-relaxed italic">
+                    <p className="text-sm text-[#0F172A] leading-relaxed italic">
                       &ldquo;{item.quote}&rdquo;
                     </p>
-                    <footer className="text-xs text-[#3E4C5E] pt-3 border-t border-[#E6E2DA]">
-                      <strong className="text-[#0B1F3A] block">{item.patient_label}</strong>
+                    <footer className="text-xs text-[#334155] pt-3 border-t border-[#E2E8F0]">
+                      <strong className="text-[#0F172A] block">{item.patient_label}</strong>
                       <span>{item.treatment_context}</span>
                     </footer>
                   </blockquote>
                 ))}
               </div>
             ) : (
-              <div className="p-6 rounded-2xl bg-[#FAF8F5] border border-[#E6E2DA] flex flex-col md:flex-row md:items-center justify-between gap-4">
-                <p className="text-sm text-[#3E4C5E] max-w-2xl leading-relaxed">
+              <div className="p-6 rounded-2xl bg-[#FAF7FB] border border-[#E2E8F0] flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <p className="text-sm text-[#334155] max-w-2xl leading-relaxed">
                   To uphold strict medical ethics and patient privacy, testimonials are published
                   here only after explicit written patient consent is verified through our clinic
                   administration.
                 </p>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 text-xs font-medium text-[#1A5A96] hover:text-[#0B1F3A] shrink-0"
+                  className="inline-flex items-center gap-2 text-xs font-medium text-[#9B528F] hover:text-[#0F172A] shrink-0"
                 >
                   <span>Share Consented Feedback</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -627,16 +627,16 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="space-y-2">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1A5A96]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9B528F]">
                 Patient Education Library
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A]">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A]">
                 Latest Oncology Insights &amp; Guides
               </h2>
             </div>
             <Link
               href="/blog"
-              className="inline-flex items-center gap-2 text-sm font-medium text-[#1A5A96] hover:text-[#0B1F3A]"
+              className="inline-flex items-center gap-2 text-sm font-medium text-[#9B528F] hover:text-[#0F172A]"
             >
               <span>View All Articles</span>
               <ArrowRight className="w-4 h-4" />
@@ -650,7 +650,7 @@ export default function HomePage() {
                 href={`/blog/${post.slug}`}
                 className="editorial-card rounded-2xl overflow-hidden flex flex-col group"
               >
-                <div className="aspect-[16/9] overflow-hidden bg-[#FAF8F5]">
+                <div className="aspect-[16/9] overflow-hidden bg-[#FAF7FB]">
                   <img
                     src={post.featured_image}
                     alt={post.title}
@@ -659,17 +659,17 @@ export default function HomePage() {
                 </div>
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                   <div className="space-y-2.5">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0E7C7B]">
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0EA5E9]">
                       {post.category}
                     </span>
-                    <h3 className="font-display text-lg font-semibold text-[#0B1F3A] group-hover:text-[#1A5A96] transition-colors leading-snug">
+                    <h3 className="font-display text-lg font-semibold text-[#0F172A] group-hover:text-[#9B528F] transition-colors leading-snug">
                       {post.title}
                     </h3>
-                    <p className="text-sm text-[#3E4C5E] leading-relaxed line-clamp-3">
+                    <p className="text-sm text-[#334155] leading-relaxed line-clamp-3">
                       {post.excerpt}
                     </p>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1A5A96]">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#9B528F]">
                     <span>Read Article</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>
@@ -681,16 +681,16 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 15: FAQS */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F5] border-y border-[#E6E2DA]">
+      <section className="py-20 lg:py-28 bg-[#FAF7FB] border-y border-[#E2E8F0]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0E7C7B]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">
               Common Questions
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A]">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A]">
               Frequently Asked Questions
             </h2>
-            <p className="text-sm sm:text-base text-[#3E4C5E]">
+            <p className="text-sm sm:text-base text-[#334155]">
               Clear answers to help patients and caregivers prepare with confidence.
             </p>
           </div>
@@ -703,38 +703,38 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             <div className="lg:col-span-5 space-y-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1A5A96]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9B528F]">
                 Schedule a Visit
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0B1F3A] leading-tight">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F172A] leading-tight">
                 Book a Consultation or Second Opinion
               </h2>
-              <p className="text-base text-[#3E4C5E] leading-relaxed">
+              <p className="text-base text-[#334155] leading-relaxed">
                 Reach out to schedule an in-person radiation oncology consultation at Omega
                 Hospitals, Banjara Hills, Hyderabad.
               </p>
 
-              <div className="space-y-4 pt-2 text-sm text-[#3E4C5E]">
+              <div className="space-y-4 pt-2 text-sm text-[#334155]">
                 <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-[#1A5A96] mt-0.5 shrink-0" />
+                  <MapPin className="w-5 h-5 text-[#9B528F] mt-0.5 shrink-0" />
                   <div>
-                    <p className="font-semibold text-[#0B1F3A]">Omega Hospitals, Banjara Hills</p>
+                    <p className="font-semibold text-[#0F172A]">Omega Hospitals, Banjara Hills</p>
                     <p>{settings.hospital_address}</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Clock className="w-5 h-5 text-[#0E7C7B] mt-0.5 shrink-0" />
+                  <Clock className="w-5 h-5 text-[#0EA5E9] mt-0.5 shrink-0" />
                   <div>
-                    <p className="font-semibold text-[#0B1F3A]">Consultation Hours</p>
+                    <p className="font-semibold text-[#0F172A]">Consultation Hours</p>
                     <p>{settings.opd_hours}</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Phone className="w-5 h-5 text-[#B6914C] mt-0.5 shrink-0" />
+                  <Phone className="w-5 h-5 text-[#8B5CF6] mt-0.5 shrink-0" />
                   <div>
-                    <p className="font-semibold text-[#0B1F3A]">Direct Desk</p>
+                    <p className="font-semibold text-[#0F172A]">Direct Desk</p>
                     <p>
-                      <a href={telHref} className="text-[#1A5A96] hover:underline">
+                      <a href={telHref} className="text-[#9B528F] hover:underline">
                         {phone}
                       </a>{" "}
                       · Hospital: {settings.phone_hospital}
@@ -746,16 +746,16 @@ export default function HomePage() {
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
                   href={telHref}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FAF8F5] border border-[#E6E2DA] text-sm font-medium text-[#0B1F3A] hover:border-[#1A5A96]/40"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FAF7FB] border border-[#E2E8F0] text-sm font-medium text-[#0F172A] hover:border-[#9B528F]/40"
                 >
-                  <Phone className="w-4 h-4 text-[#0E7C7B]" />
+                  <Phone className="w-4 h-4 text-[#0EA5E9]" />
                   <span>Call Now</span>
                 </a>
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0E7C7B] text-white text-sm font-medium hover:bg-[#0B6665]"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0EA5E9] text-white text-sm font-medium hover:bg-[#0284C7]"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>WhatsApp Enquiry</span>
@@ -763,8 +763,8 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="lg:col-span-7 rounded-3xl bg-[#FAF8F5] border border-[#E6E2DA] p-6 sm:p-8 lg:p-10">
-              <h3 className="font-display text-xl font-semibold text-[#0B1F3A] mb-5">
+            <div className="lg:col-span-7 rounded-3xl bg-[#FAF7FB] border border-[#E2E8F0] p-6 sm:p-8 lg:p-10">
+              <h3 className="font-display text-xl font-semibold text-[#0F172A] mb-5">
                 Online Appointment Request
               </h3>
               <AppointmentForm sourcePage="/" />

@@ -32,7 +32,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
   )}`;
 
   return (
-    <footer className="bg-[#0B1F3A] text-slate-300 border-t border-white/10">
+    <footer className="bg-[#0F172A] text-slate-300 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
@@ -49,7 +49,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0E7C7B] hover:bg-[#0B6665] text-white text-xs font-medium transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white text-xs font-medium transition-colors"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
                 <span>WhatsApp Enquiry</span>
@@ -88,7 +88,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
 
           {/* Treatment Technologies */}
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#B6914C]">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8B5CF6]">
               Radiation Technologies
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -113,7 +113,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
 
           {/* Patient Resources */}
           <div className="lg:col-span-2 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#B6914C]">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8B5CF6]">
               Patient Care
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -138,16 +138,16 @@ export function SiteFooter({ settings }: SiteFooterProps) {
 
           {/* Clinic Contact */}
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#B6914C]">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8B5CF6]">
               Consultation Desk
             </h3>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#B6914C] mt-0.5 shrink-0" />
+                <MapPin className="w-4 h-4 text-[#8B5CF6] mt-0.5 shrink-0" />
                 <span>{address}</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#0E7C7B] shrink-0" />
+                <Phone className="w-4 h-4 text-[#0EA5E9] shrink-0" />
                 <span>
                   <a href={`tel:${phone.replace(/[^+\d]/g, "")}`} className="hover:text-white">
                     {phone}
@@ -159,13 +159,13 @@ export function SiteFooter({ settings }: SiteFooterProps) {
                 </span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#0E7C7B] shrink-0" />
+                <Mail className="w-4 h-4 text-[#0EA5E9] shrink-0" />
                 <a href={`mailto:${email}`} className="hover:text-white break-all">
                   {email}
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
-                <Clock className="w-4 h-4 text-[#B6914C] mt-0.5 shrink-0" />
+                <Clock className="w-4 h-4 text-[#8B5CF6] mt-0.5 shrink-0" />
                 <span>{opd}</span>
               </li>
             </ul>

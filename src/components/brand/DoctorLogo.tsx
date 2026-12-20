@@ -8,7 +8,7 @@ interface DoctorLogoProps {
 
 /**
  * Original Brand Identity for Dr. Siva Kumar G (Radiation Oncology).
- * Symbol: Converging precision beam arcs & protected focal core.
+ * Styled with the signature #9B528F Orchid Plum -> #8B5CF6 Violet & #0EA5E9 Sky palette.
  */
 export function DoctorLogo({
   variant = "compact",
@@ -16,14 +16,10 @@ export function DoctorLogo({
   className = "",
 }: DoctorLogoProps) {
   const isDark = theme === "dark";
-  const primaryText = isDark ? "text-white" : "text-[#0B1F3A]";
-  const subText = isDark ? "text-slate-300" : "text-[#4A5568]";
-  const outerRing = isDark ? "#5BA4E6" : "#1A5A96";
-  const innerRing = isDark ? "#2EC4B6" : "#0E7C7B";
-  const goldAccent = "#B6914C";
-  const markBg = isDark ? "rgba(255,255,255,0.06)" : "#0B1F3A";
-
+  const primaryText = isDark ? "text-white" : "text-[#0F172A]";
+  const subText = isDark ? "text-slate-300" : "text-[#64748B]";
   const iconSize = variant === "primary" ? 44 : variant === "mobile" ? 34 : 38;
+  const gradId = `sg-grad-${variant}-${theme}`;
 
   const Mark = (
     <svg
@@ -34,23 +30,30 @@ export function DoctorLogo({
       aria-hidden="true"
       className="shrink-0"
     >
-      <rect width="64" height="64" rx="16" fill={markBg} />
+      <defs>
+        <linearGradient id={gradId} x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#9B528F" />
+          <stop offset="100%" stopColor="#8B5CF6" />
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" rx="16" fill={`url(#${gradId})`} />
       <circle
         cx="32"
         cy="32"
         r="21"
-        stroke={outerRing}
+        stroke="#FFFFFF"
+        strokeOpacity="0.65"
         strokeWidth="2.2"
         strokeDasharray="11 5"
       />
-      <circle cx="32" cy="32" r="13.5" stroke={innerRing} strokeWidth="2.2" />
+      <circle cx="32" cy="32" r="13.5" stroke="#0EA5E9" strokeWidth="2.2" />
       <path
         d="M32 7V16M32 48V57M7 32H16M48 32H57"
-        stroke={goldAccent}
+        stroke="#FFFFFF"
         strokeWidth="2.2"
         strokeLinecap="round"
       />
-      <circle cx="32" cy="32" r="4.5" fill={goldAccent} />
+      <circle cx="32" cy="32" r="4.5" fill="#FFFFFF" />
     </svg>
   );
 
